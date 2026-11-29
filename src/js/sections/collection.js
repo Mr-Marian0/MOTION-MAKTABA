@@ -1,5 +1,5 @@
 /**
- * SECTION 2 — CARD CATALOG
+ * SECTION 2 — COLLECTION
  *
  * Renders one row per entry in src/data/cards.js. Rows alternate:
  * odd rows put the kraft plate (live demo) on the left and the text on the
@@ -28,11 +28,11 @@ function renderRow(card, i, total, demoHTML) {
   const side = i % 2 === 0 ? 'left' : 'right'; // which side the plate is on
   const tearSide = side === 'left' ? 'right' : 'left';
   return `
-    <li class="catalog-row catalog-row--${side}" data-effect-host data-row>
-      <div class="catalog-row__band paper-cream tear-edge--${tearSide} tear-v${(i % 3) + 1}" data-row-band aria-hidden="true"></div>
-      <span class="catalog-row__num" data-row-num aria-hidden="true">${pad(i + 1)}</span>
+    <li class="collection-row collection-row--${side}" data-effect-host data-row>
+      <div class="collection-row__band paper-cream tear-edge--${tearSide} tear-v${(i % 3) + 1}" data-row-band aria-hidden="true"></div>
+      <span class="collection-row__num" data-row-num aria-hidden="true">${pad(i + 1)}</span>
 
-      <div class="catalog-row__plate" data-row-plate>
+      <div class="collection-row__plate" data-row-plate>
         <div class="mm-plate paper-kraft">
           <span class="mm-plate__tape tape" aria-hidden="true"></span>
           <div class="mm-plate__demo" aria-hidden="true"
@@ -44,17 +44,17 @@ function renderRow(card, i, total, demoHTML) {
         </div>
       </div>
 
-      <div class="catalog-row__text">
-        <p class="catalog-row__code folio" data-row-text>
+      <div class="collection-row__text">
+        <p class="collection-row__code folio" data-row-text>
           <span>Drawer ${pad(i + 1)} of ${pad(total)}</span>
           <span>${(card.items || []).length} elements</span>
         </p>
-        <h3 class="catalog-row__title" data-row-text>
-          <a class="catalog-row__link" href="library/${esc(card.category)}.html"
+        <h3 class="collection-row__title" data-row-text>
+          <a class="collection-row__link" href="library/${esc(card.category)}.html"
              data-transition data-transition-label="${esc(card.title)}">${esc(card.title)}</a>
         </h3>
-        <p class="catalog-row__desc" data-row-text>${esc(card.description)}</p>
-        <ul class="catalog-row__items" aria-label="Filed in this drawer">
+        <p class="collection-row__desc" data-row-text>${esc(card.description)}</p>
+        <ul class="collection-row__items" aria-label="Filed in this drawer">
           ${(card.items || [])
             .map((item) =>
               card.itemLinks
@@ -64,21 +64,21 @@ function renderRow(card, i, total, demoHTML) {
             )
             .join('')}
         </ul>
-        <span class="catalog-row__cta" data-row-text aria-hidden="true">Open the drawer <i>→</i></span>
+        <span class="collection-row__cta" data-row-text aria-hidden="true">Open the drawer <i>→</i></span>
       </div>
 
-      <a class="catalog-row__hit" href="library/${esc(card.category)}.html" tabindex="-1" aria-hidden="true"
+      <a class="collection-row__hit" href="library/${esc(card.category)}.html" tabindex="-1" aria-hidden="true"
          data-transition data-transition-label="${esc(card.title)}"></a>
     </li>`;
 }
 
 export default {
-  name: 'card-catalog',
+  name: 'collection',
   _ctx: null,
 
   async init(el, { gsap, reducedMotion }) {
-    const list = el.querySelector('[data-catalog-grid]');
-    const count = el.querySelector('[data-catalog-count]');
+    const list = el.querySelector('[data-collection-grid]');
+    const count = el.querySelector('[data-collection-count]');
     if (!list) return;
 
     // Fetch each row's demo markup from its effect module.
@@ -97,7 +97,7 @@ export default {
 
     this._ctx = gsap.context(() => {
       list.querySelectorAll('[data-row]').forEach((row) => {
-        const dir = row.classList.contains('catalog-row--left') ? -1 : 1; // plate side
+        const dir = row.classList.contains('collection-row--left') ? -1 : 1; // plate side
         const band = row.querySelector('[data-row-band]');
         const plate = row.querySelector('[data-row-plate]');
         const num = row.querySelector('[data-row-num]');

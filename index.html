@@ -70,7 +70,7 @@
               <blockquote data-hero="quote-text">“AI is about amplifying human potential, not replacing it.”</blockquote>
               <figcaption data-hero="quote-by">Fei-Fei Li</figcaption>
             </figure>
-            <a class="hero-explore" href="#catalog" data-hero="explore">Explore <i aria-hidden="true">↓</i></a>
+            <a class="hero-explore" href="#collection" data-hero="explore">Explore <i aria-hidden="true">↓</i></a>
           </div>
 
           <!-- 4. Cream paper panels: the torn cover -->
@@ -116,50 +116,41 @@
       </section>
 
       <!-- ================================================================
-           SECTION 2 — CARD CATALOG
+           SECTION 2 — COLLECTION
            A cream sheet torn along its top, laid over the end of the hero.
            Rows (alternating left / right) are rendered from
-           src/data/cards.js into [data-catalog-grid].
+           src/data/cards.js into [data-collection-grid].
            ================================================================ -->
       <section
-        id="catalog"
-        data-section="card-catalog"
-        class="catalog paper-cream tear-edge--top tear-v2"
-        aria-labelledby="catalog-title"
+        id="collection"
+        data-section="collection"
+        class="collection paper-cream tear-edge--top tear-v2"
+        aria-labelledby="collection-title"
       >
-        <header class="catalog__head">
+        <header class="collection__head">
           <div>
-            <p class="catalog__folio folio">Vol. 01 — Index of motion</p>
-            <h2 class="catalog__title" id="catalog-title">
+            <p class="collection__folio folio">Vol. 01 — Index of motion</p>
+            <h2 class="collection__title" id="collection-title">
               The
-              <span class="catalog__mark">
+              <span class="collection__mark">
                 Collections
-                <svg
-                  class="catalog__scribble"
-                  viewBox="0 0 360 120"
-                  aria-hidden="true"
-                  data-effect="line-draw"
-                  data-effect-options='{"mode":"view","duration":1.6}'
-                >
-                  <path d="M40 78 C 22 40, 120 14, 220 16 C 312 18, 352 44, 338 72 C 322 104, 210 112, 130 106 C 60 100, 18 88, 30 62 C 40 42, 92 30, 150 28" />
-                </svg>
               </span>
             </h2>
           </div>
 
-          <div class="catalog__aside">
-            <p class="catalog__lede">
-              An index of interface parts, filed like an old archive. Each drawer holds one family of components,
-              each pinned with a small working specimen. Open a drawer to see what's inside.
+          <div class="collection__aside">
+            <p class="collection__lede">
+              A library of UI components, grouped by type. Each group has a live demo.
+              Open one to see all of its components.
             </p>
-            <p class="catalog__meta folio">
-              <span data-catalog-count>— drawers</span>
+            <p class="collection__meta folio">
+              <span data-collection-count>— drawers</span>
               <span>Filed 2026</span>
             </p>
           </div>
         </header>
 
-        <ul class="catalog__list" data-catalog-grid aria-label="Component categories"></ul>
+        <ul class="collection__list" data-collection-grid aria-label="Component categories"></ul>
       </section>
     </main>
   </body>

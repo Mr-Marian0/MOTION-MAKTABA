@@ -21,7 +21,7 @@ Stack: HTML · plain CSS (tokens + layers, no build step) · GSAP + ScrollTrigge
 | # | Section | HTML | CSS | JS |
 |---|---|---|---|---|
 | 1 | Portal Hero | `index.html` | `src/styles/sections/portal-hero.css` | `src/js/sections/portal-hero.js` |
-| 2 | The Collections | `index.html` (`#catalog`) | `src/styles/sections/card-catalog.css` | `src/js/sections/card-catalog.js` + `src/data/cards.js` |
+| 2 | The Collections | `index.html` (`#collection`) | `src/styles/sections/collection.css` | `src/js/sections/collection.js` + `src/data/cards.js` |
 | — | Library pages | `library/*.html` | `src/styles/pages/library.css` | `src/js/sections/library-header.js` |
 | — | Design lab (every drawer) | `library/*.html` | `src/styles/pages/lab.css` | `src/js/sections/specimen-lab.js` + `lab-code.js`, designs in `src/js/specimens/<drawer>/` |
 | — | Page transition | (injected) | `src/styles/components/page-transition.css` | `src/js/core/page-transition.js` |
@@ -29,7 +29,7 @@ Stack: HTML · plain CSS (tokens + layers, no build step) · GSAP + ScrollTrigge
 **Section 2** lists 8 component drawers in alternating left/right rows: Navigation, Buttons & Controls, Cards & Containers, Panels & Sections, Overlays & Popups, Forms & Inputs, Typography & Media, Data & Feedback. Each row has a kraft plate with a looping paper mock-up (the `ui-specimen` effect), and each drawer opens its own page in `library/`. Every drawer page is a design lab. Navigation Bar has 14 designs, Buttons & Controls 7, Cards & Containers 6, Panels & Sections 6, Forms & Inputs 6, Overlays & Popups 7, Typography & Media 8 and Data & Feedback 7 (61 in all). A drawer with no designs shows a "drawer empty" guide.
 
 **Effects** (each works anywhere with `data-effect`):
-`ui-specimen` (the catalog plates, `{"kind":"navigation|controls|cards|panels|overlays|forms|media|data"}`) · `line-draw` (the catalog scribble) · `scroll-reveal` · `letter-scatter` · `magnetic-hover` · `tear-wipe`. They're in `src/js/effects/`, with styles in `src/styles/effects/`.
+`ui-specimen` (the collection plates, `{"kind":"navigation|controls|cards|panels|overlays|forms|media|data"}`) · `line-draw` · `scroll-reveal` · `letter-scatter` · `magnetic-hover` · `tear-wipe`. They're in `src/js/effects/`, with styles in `src/styles/effects/`.
 
 **Replace the hero image:** put your photo in `src/assets/images/` and update the `src` of `[data-hero="media"]` in `index.html`. The current `hero.svg` is placeholder artwork.
 

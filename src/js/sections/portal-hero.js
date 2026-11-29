@@ -38,7 +38,7 @@ export default {
     q('[data-hero="quote-text"]').textContent = `“${text}”`;
     q('[data-hero="quote-by"]').textContent = by;
     this._onExplore = (e) => {
-      const target = document.querySelector('#catalog');
+      const target = document.querySelector('#collection');
       if (!target) return;
       e.preventDefault();
       if (lenis && !reducedMotion) lenis.scrollTo(target, { duration: 1.6 });

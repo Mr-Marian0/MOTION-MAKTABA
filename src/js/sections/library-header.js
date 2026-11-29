@@ -36,7 +36,7 @@ export default {
 
     el.innerHTML = `
       <nav class="library-header__nav folio" aria-label="Library">
-        <a class="mm-link" href="../index.html#catalog" data-transition data-transition-label="The Collections">← The Collections</a>
+        <a class="mm-link" href="../index.html#collection" data-transition data-transition-label="The Collections">← The Collections</a>
         <span>MY — Motion Maktaba</span>
       </nav>
 

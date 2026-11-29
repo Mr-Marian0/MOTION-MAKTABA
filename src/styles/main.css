@@ -28,7 +28,7 @@
 
 /* Sections */
 @import url("./sections/portal-hero.css") layer(components);
-@import url("./sections/card-catalog.css") layer(components);
+@import url("./sections/collection.css") layer(components);
 
 /* Pages */
 @import url("./pages/library.css") layer(components);
