@@ -1,0 +1,12 @@
+/* Fly Breadcrumbs: the bird's anchor point is its feet, placed on top of the current crumb. */
+@import url('_nav.css');
+.sp-fly__wrap { position: relative; padding-top: 3em; }
+.sp-fly__bird { position: absolute; top: 0; left: 0; width: 0; height: 0; pointer-events: none; }
+.sp-fly__body { position: absolute; bottom: 0; left: -1.2em; display: block; width: 2.4em; height: 2.4em; transform-origin: 50% 100%; }
+.sp-fly__body svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.sp-fly__body ellipse, .sp-fly__body circle:not(.sp-fly__eye) { fill: var(--sp-accent); stroke: var(--color-ink); stroke-width: 1; }
+.sp-fly__wing { fill: color-mix(in srgb, var(--sp-accent) 70%, white); stroke: var(--color-ink); stroke-width: 1; }
+.sp-fly__wing--back { fill: color-mix(in srgb, var(--sp-accent) 70%, black); }
+.sp-fly__beak { fill: #e0a43a; stroke: var(--color-ink); stroke-width: 0.6; }
+.sp-fly__eye { fill: var(--color-bone); }
+.sp-fly__legs { fill: none; stroke: var(--color-ink); stroke-width: 1; stroke-linecap: round; }

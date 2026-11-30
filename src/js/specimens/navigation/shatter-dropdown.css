@@ -1,0 +1,11 @@
+/* Shatter Dropdown: twelve copies of the panel, each clipped to one triangle, stacked exactly over the real one. */
+@import url('_nav.css');
+.sp-sht .sp-nv__links { align-items: center; }
+.sp-sht__has { position: relative; }
+.sp-sht .sp-nv__trigger em { display: inline-block; font-style: normal; }
+.sp-sht__box { position: absolute; top: calc(100% + 1.2em); left: -1em; z-index: 5; }
+.sp-sht__shards { position: absolute; inset: 0; pointer-events: none; }
+.sp-sht__shard { position: absolute; inset: 0; box-shadow: none; }
+.sp-sht .sp-nv__menu { min-width: 12em; background: linear-gradient(135deg, var(--color-bone), color-mix(in srgb, var(--sp-accent) 14%, var(--color-bone))); }
+.sp-sht .sp-nv__menu a { text-transform: none; }
+.sp-sht__menu a:hover { color: var(--color-bone); background: var(--sp-accent); }

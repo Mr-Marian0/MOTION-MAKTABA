@@ -1,0 +1,4 @@
+/* Sort Breadcrumbs: while it glitches, a canvas copy of the crumb is laid exactly over it. */
+@import url('_nav.css');
+.sp-pxs__canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; image-rendering: pixelated; }
+.sp-pxs .sp-nv__crumbs a[aria-current] { color: var(--sp-accent); }

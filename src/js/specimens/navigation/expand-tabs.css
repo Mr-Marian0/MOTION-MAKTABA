@@ -1,0 +1,8 @@
+/* Expand Tabs: each label is clipped and grows from width 0 to auto. */
+@import url('_nav.css');
+.sp-exp__bar { gap: 0.4em; padding: 0.4em; background: var(--color-bone); border: 1.5px solid var(--color-ink); border-radius: 3em; box-shadow: 0.25em 0.25em 0 var(--color-ink); }
+.sp-exp__tab { display: inline-flex; align-items: center; padding: 0.6em 0.8em; border-radius: 2em; white-space: nowrap; transition: background-color 0.3s, color 0.3s; }
+.sp-exp__tab[aria-selected='true'] { color: var(--color-bone); background: var(--sp-accent); }
+.sp-exp__icon { display: inline-block; width: 1.2em; font-size: 1.15em; text-align: center; }
+.sp-exp__label { display: inline-block; overflow: hidden; }
+.sp-exp__label > span { display: inline-block; padding-left: 0.5em; }

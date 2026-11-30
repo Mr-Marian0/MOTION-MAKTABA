@@ -1,0 +1,6 @@
+/* Echo Pagination: echoes are fainter, slightly smaller copies of the marker, drawn under it. */
+@import url('_nav.css');
+.sp-ech__dot { position: absolute; top: 0.55em; left: 0; z-index: 1; width: 2.4em; height: 2.4em; background: var(--sp-accent); border-radius: 50%; pointer-events: none; }
+.sp-ech__dot--echo { background: none; border: 2px solid var(--sp-accent); scale: calc(1 - var(--j) * 0.08); }
+.sp-ech .sp-nv__pg { transition: color 0.2s 0.2s; }
+.sp-ech .sp-nv__pg[aria-current] { color: var(--color-bone); }

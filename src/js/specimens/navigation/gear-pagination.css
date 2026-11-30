@@ -1,0 +1,13 @@
+/* Gear Pagination: the machine hangs under the pill; gear centres sit on its top line (big) or lower (idlers),
+   placed by x/y from the pill's left edge. The rack's teeth have the big gear's tooth pitch (2π·1.2em / 10). */
+@import url('_nav.css');
+.sp-gr { padding-bottom: 7em; }
+.sp-gr__machine { position: absolute; top: calc(100% + 2.7em); left: 0; width: 100%; height: 0; }
+.sp-gr__big, .sp-gr__idler { position: absolute; top: 0; left: 0; width: 0; height: 0; }
+.sp-gr__gear { position: absolute; top: 0; left: 0; translate: -50% -50%; overflow: visible; }
+.sp-gr__gear polygon { fill: var(--color-kraft-core); stroke: var(--color-ink); stroke-width: 0.06; stroke-linejoin: round; }
+.sp-gr__idler polygon { fill: var(--color-kraft); }
+.sp-gr__gear circle { fill: var(--color-ink); }
+.sp-gr__gear line { stroke: var(--color-ink); stroke-width: 0.08; }
+.sp-gr__rack { position: absolute; bottom: 1.2em; left: 0; height: 0.75em; border-top: 1.5px solid var(--color-ink); background: repeating-linear-gradient(90deg, var(--sp-accent) 0 0.38em, transparent 0.38em 0.754em) bottom / 100% 0.3em no-repeat, linear-gradient(var(--sp-accent), var(--sp-accent)) top / 100% 0.36em no-repeat; }
+.sp-gr .sp-nv__pg[aria-current] { color: var(--color-bone); background: var(--sp-accent); transition: background-color 0.3s 0.4s, color 0.3s 0.4s; }

@@ -1,0 +1,6 @@
+/* Caustic Breadcrumbs: each crumb holds a pool behind its label; the SVG filter paints the caustic net onto it. */
+@import url('_nav.css');
+.sp-cst .sp-nv__crumbs { gap: 0.4em; padding: 0.8em 1.1em; }
+.sp-cst .sp-nv__crumbs a { padding: 0.45em 0.7em; }
+.sp-cst__pool { position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, color-mix(in srgb, var(--sp-accent) 70%, white), var(--sp-accent)); border-radius: 0.4em; box-shadow: inset 0 0.15em 0.3em rgb(0 0 0 / 0.35); transform-origin: 50% 100%; }
+.sp-cst .sp-nv__crumbs a[aria-current] { color: var(--color-bone); text-shadow: 0 1px 0 rgb(0 0 0 / 0.35); }

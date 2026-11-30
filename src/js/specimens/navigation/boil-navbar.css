@@ -1,0 +1,4 @@
+/* Boil Navbar: the pencil loops are drawn in an SVG over the bar (px coordinates from its corner). */
+@import url('_nav.css');
+.sp-boil__svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.sp-boil__loop { fill: none; stroke: var(--sp-accent); stroke-width: 0.16em; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; }

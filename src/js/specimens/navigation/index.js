@@ -45,5 +45,31 @@ export default [
   'turbulence-dropdown', // Fluid-flow
   'holo-tabs', // Light-effect
   'pixel-burger', // Glitching
+  // Second round: one more per motion-effect family, in taxonomy order
+  'morph-pagination', // Deformation
+  'expand-tabs', // Scaling
+  'concertina-breadcrumbs', // Folding
+  'shatter-dropdown', // Fragmentation
+  'frost-sidebar', // Phase-change
+  'scrape-navbar', // Sliding
+  'eject-menu', // Rising
+  'freefall-dropdown', // Falling
+  'fly-breadcrumbs', // Locomotion
+  'levitate-tabs', // Floating
+  'spline-sidebar', // Path-following
+  'somersault-navbar', // Rotating
+  'ellipse-dropdown', // Orbiting
+  'gear-pagination', // Mechanical-motion
+  'resonance-navbar', // Oscillating
+  'recoil-tabs', // Bouncing
+  'reach-sidebar', // Physics-based-motion
+  'windup-menu', // Secondary-motion
+  'sand-tabs', // Particle-motion
+  'boil-navbar', // Procedural-motion
+  'echo-pagination', // Motion-trail
+  'ripple-sidebar', // Wave-propagation
+  'vortex-menu', // Fluid-flow
+  'caustic-breadcrumbs', // Light-effect
+  'sort-breadcrumbs', // Glitching
 ];
 // Add new ids at the END so existing card numbers (used as >Element>N) never shift.

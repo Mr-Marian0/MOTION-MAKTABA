@@ -1,0 +1,6 @@
+/* Morph Pagination: the marker is a square box shaped by a 40-point clip-path polygon. */
+@import url('_nav.css');
+.sp-mrp .sp-nv__pill { padding: 0.7em; gap: 0.6em; }
+.sp-mrp__mark { position: absolute; top: 0.45em; left: -0.25em; width: 2.9em; height: 2.9em; background: var(--sp-accent); pointer-events: none; }
+.sp-mrp .sp-nv__pg { transition: color 0.25s 0.2s; }
+.sp-mrp .sp-nv__pg[aria-current] { color: var(--color-bone); }

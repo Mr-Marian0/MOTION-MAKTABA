@@ -1,0 +1,9 @@
+/* Ellipse Dropdown: items are free-standing pills, so each can travel its own orbit. */
+@import url('_nav.css');
+.sp-ell .sp-nv__links { align-items: center; }
+.sp-ell__has { position: relative; }
+.sp-ell .sp-nv__trigger em { display: inline-block; font-style: normal; }
+.sp-ell__menu { position: absolute; top: calc(100% + 1.3em); left: -1.5em; z-index: 5; display: grid; gap: 0.35em; width: 10em; }
+.sp-ell__item a { display: block; padding: 0.5em 1em; text-transform: none; letter-spacing: 0.06em; background: var(--color-bone); border: 1.5px solid var(--color-ink); border-radius: 2em; box-shadow: 0.15em 0.15em 0 var(--color-ink); }
+.sp-ell__item a:hover { color: var(--color-bone); background: var(--sp-accent); }
+.sp-ell__item:nth-child(odd) a { border-color: var(--sp-accent); }

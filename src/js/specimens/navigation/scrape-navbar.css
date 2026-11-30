@@ -1,0 +1,9 @@
+/* Scrape Navbar: stripes and knife are placed by x from the bar's left inner edge. */
+@import url('_nav.css');
+.sp-scr .sp-bar { padding-bottom: 1.3em; }
+.sp-scr__paint { position: absolute; bottom: 0.7em; left: 0; height: var(--sp-thick, 5px); background: var(--sp-accent); border-radius: 0.2em 0.6em 0.3em 0.5em; pointer-events: none; }
+.sp-scr__knife { position: absolute; bottom: 0.45em; left: 0; width: 0; height: 0; pointer-events: none; }
+/* blade: a thin steel wedge whose edge sits on the bar, leaning back from the direction of travel */
+.sp-scr__knife::before { content: ''; position: absolute; bottom: 0; left: -0.15em; width: 0.35em; height: 2.2em; background: linear-gradient(90deg, #9aa0a6, #e4e7ea 50%, #8a9096); border: 1px solid var(--color-ink); border-radius: 0.2em 0.2em 0.05em 0.05em; transform: skewX(-28deg); transform-origin: 50% 100%; }
+.sp-scr__knife::after { content: ''; position: absolute; bottom: 1.9em; left: 0.55em; width: 0.5em; height: 1.4em; background: var(--color-kraft-deep); border-radius: 0.25em; transform: skewX(-28deg); }
+.sp-scr__blob { position: absolute; bottom: 0; left: 0.15em; width: 1.1em; height: 0.8em; background: var(--sp-accent); border-radius: 60% 40% 50% 50%; transform-origin: 0% 100%; }

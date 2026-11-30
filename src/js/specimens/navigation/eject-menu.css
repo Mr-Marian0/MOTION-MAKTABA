@@ -1,0 +1,10 @@
+/* Eject Menu: the stack clips at the slot line, so cards below it are hidden; overflow is open upward for the pop. */
+@import url('_nav.css');
+.sp-ej { display: grid; place-items: end center; padding-bottom: 3.4em; }
+.sp-ej__unit { display: grid; justify-items: center; width: 15em; }
+.sp-ej__stack { position: relative; display: grid; gap: 0.4em; width: 12em; clip-path: inset(-20em -2em 0 -2em); }
+.sp-ej__card a { display: block; padding: 0.55em 1em; letter-spacing: 0.1em; text-transform: uppercase; text-align: center; background: var(--color-kraft-core); border: 1.5px solid var(--color-ink); border-radius: 0.4em 0.4em 0.2em 0.2em; box-shadow: inset 0 -0.3em 0 var(--color-kraft); }
+.sp-ej__card a:hover { background: var(--color-bone); }
+.sp-ej__base { position: relative; display: grid; place-items: center; width: 15em; height: 3.6em; background: var(--sp-accent); border: 1.5px solid var(--color-ink); border-radius: 0.8em; box-shadow: 0.25em 0.25em 0 var(--color-ink); }
+.sp-ej__slot { position: absolute; top: 0.35em; left: 1.2em; right: 1.2em; height: 0.35em; background: var(--color-ink); border-radius: 1em; }
+.sp-ej .sp-nv__burger { width: 2.5em; height: 2.5em; margin-top: 0.4em; }

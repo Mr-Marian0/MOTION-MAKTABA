@@ -1,0 +1,8 @@
+/* Levitate Tabs: tabs sit on a shelf line; each slot keeps its shadow on the shelf while the tab moves. */
+@import url('_nav.css');
+.sp-lev { gap: 1.6em; }
+.sp-lev__shelf { gap: 0.6em; padding: 2.4em 0.8em 0; border-bottom: 3px solid var(--color-umber); }
+.sp-lev__slot { position: relative; display: grid; justify-items: center; }
+.sp-lev__tab { background: var(--color-bone); border: 1.5px solid var(--color-ink); border-radius: 0.4em; transform-origin: 50% 100%; }
+.sp-lev__tab[aria-selected='true'] { color: var(--color-bone); background: var(--sp-accent); }
+.sp-lev__shadow { position: absolute; bottom: -0.25em; left: 8%; right: 8%; height: 0.5em; background: rgb(17 17 17 / 0.6); border-radius: 50%; opacity: 0.6; pointer-events: none; }

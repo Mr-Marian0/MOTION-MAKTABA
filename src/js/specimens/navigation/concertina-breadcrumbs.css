@@ -1,0 +1,7 @@
+/* Concertina Breadcrumbs: each pleat is a paper leaf hinged on alternate sides; its <li> narrows to 0.55em when folded. */
+@import url('_nav.css');
+.sp-cnc .sp-nv__crumbs { gap: 0.35em; }
+.sp-cnc__seg { display: inline-flex; overflow: visible; }
+.sp-cnc__seg a.sp-cnc__leaf { padding: 0.3em 0.6em; white-space: nowrap; background: var(--color-kraft-core); border: 1px solid var(--color-ink); }
+.sp-cnc__seg:nth-child(odd) a.sp-cnc__leaf { background: color-mix(in srgb, var(--sp-accent) 45%, var(--color-kraft-core)); }
+.sp-cnc .sp-nv__crumbs a[aria-current] { box-shadow: inset 0 -3px 0 var(--sp-accent); }

@@ -1,0 +1,10 @@
+/* Reach Sidebar: the arm is drawn in one SVG over the whole stage, above the sidebar. Coordinates are px; strokes in em. */
+@import url('_nav.css');
+.sp-ik__svg { position: absolute; inset: 0; z-index: 3; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.sp-ik__bone { stroke: var(--color-ink); stroke-width: 1.05em; stroke-linecap: round; filter: drop-shadow(0.1em 0.2em 0 rgb(17 17 17 / 0.25)); }
+.sp-ik__joint { r: 0.5em; fill: var(--sp-accent); stroke: var(--color-ink); stroke-width: 0.18em; }
+.sp-ik__base { fill: var(--color-umber); stroke: var(--color-ink); stroke-width: 0.18em; rx: 0.4em; }
+/* the claw group is scaled by em/10 in JS, so its units are tenths of an em */
+.sp-ik__claw path { fill: none; stroke: var(--color-ink); stroke-width: 3; stroke-linecap: round; }
+.sp-ik__claw circle { r: 3px; fill: var(--sp-accent); stroke: var(--color-ink); stroke-width: 1.5; }
+.sp-ik .sp-nv__side a[aria-current] { box-shadow: inset 0.25em 0 0 var(--sp-accent); }

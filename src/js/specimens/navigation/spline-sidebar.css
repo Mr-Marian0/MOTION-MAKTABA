@@ -1,0 +1,9 @@
+/* Spline Sidebar: the route runs in the 2.8em margin left of the links. */
+@import url('_nav.css');
+.sp-spl .sp-nv__side { padding-left: 2.8em; }
+.sp-spl__svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.sp-spl__route { fill: none; stroke: rgb(17 17 17 / 0.25); stroke-width: 1.5; stroke-dasharray: 3 4; }
+.sp-spl__done { fill: none; stroke: var(--sp-accent); stroke-width: 3; stroke-linecap: round; }
+.sp-spl__knots circle { fill: var(--color-bone); stroke: var(--color-ink); stroke-width: 1; }
+.sp-spl__bead { fill: var(--sp-accent); stroke: var(--color-ink); stroke-width: 1.5; }
+.sp-spl .sp-nv__side a[aria-current] { color: var(--sp-accent); }

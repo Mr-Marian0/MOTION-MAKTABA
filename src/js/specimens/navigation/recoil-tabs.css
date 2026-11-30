@@ -1,0 +1,5 @@
+/* Recoil Tabs */
+@import url('_nav.css');
+.sp-rcl .sp-nv__tabs { gap: 0.45em; }
+.sp-rcl .sp-nv__tab { background: var(--color-bone); border: 1.5px solid var(--color-ink); border-radius: 0.4em; box-shadow: 0.15em 0.15em 0 var(--color-ink); transform-origin: 50% 100%; }
+.sp-rcl .sp-nv__tab[aria-selected='true'] { color: var(--color-bone); background: var(--sp-accent); }

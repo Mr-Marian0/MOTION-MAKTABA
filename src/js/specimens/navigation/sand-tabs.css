@@ -1,0 +1,7 @@
+/* Sand Tabs: grains are placed by x/y from the tab list's corner, at the tabs' bottom edge. */
+@import url('_nav.css');
+.sp-snd .sp-nv__tabs { padding-bottom: 0.8em; border-bottom: 1.5px solid rgb(17 17 17 / 0.2); }
+.sp-snd__sand { position: absolute; inset: 0; pointer-events: none; }
+.sp-snd__sand i { position: absolute; top: 0; left: 0; width: 0.32em; height: 0.32em; margin: -0.16em; background: var(--sp-accent); border-radius: 40%; }
+.sp-snd__sand i:nth-child(3n) { background: color-mix(in srgb, var(--sp-accent) 70%, var(--color-umber)); }
+.sp-snd__sand i:nth-child(4n) { background: color-mix(in srgb, var(--sp-accent) 60%, white); }

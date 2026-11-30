@@ -1,0 +1,11 @@
+/* Free-fall Dropdown: items stack on a floor plank; they fall in from (and out past) the stage edges. */
+@import url('_nav.css');
+.sp-ffl .sp-nv__links { align-items: center; }
+.sp-ffl__has { position: relative; }
+.sp-ffl .sp-nv__trigger em { display: inline-block; font-style: normal; }
+.sp-ffl__menu { position: absolute; top: calc(100% + 1.2em); left: -1em; z-index: 5; width: 11em; }
+.sp-ffl__menu ul { display: grid; gap: 0.25em; }
+.sp-ffl__item { transform-origin: 50% 100%; }
+.sp-ffl__item a { display: block; padding: 0.5em 0.9em; text-transform: none; letter-spacing: 0.06em; background: var(--color-bone); border: 1.5px solid var(--color-ink); border-radius: 0.35em; }
+.sp-ffl__item a:hover { color: var(--color-bone); background: var(--sp-accent); }
+.sp-ffl__floor { display: block; height: 0.4em; margin-top: 0.25em; background: var(--sp-accent); border: 1.5px solid var(--color-ink); border-radius: 0.2em; }

@@ -1,0 +1,9 @@
+/* Resonance Navbar: each link sways about the foot of its fork; the dot colour is its pitch. */
+@import url('_nav.css');
+.sp-res .sp-bar { padding-bottom: 1.6em; }
+.sp-res .sp-nv__links a { transform-origin: 50% 230%; }
+.sp-res .sp-nv__links a::after { content: ''; position: absolute; top: calc(100% + 0.35em); left: 50%; width: 0.55em; height: 0.55em; margin-left: -0.275em; border-radius: 50%; background: var(--pc); box-shadow: 0 0.35em 0 -0.12em var(--color-ink); }
+.sp-res .sp-nv__links a[data-pitch='0'] { --pc: var(--sp-accent); }
+.sp-res .sp-nv__links a[data-pitch='1'] { --pc: #4f6b4a; }
+.sp-res .sp-nv__links a[data-pitch='2'] { --pc: #2f4a6b; }
+.sp-res .sp-nv__links a[aria-current] { text-decoration: underline 2px; text-underline-offset: 0.25em; }

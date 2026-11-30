@@ -1,0 +1,9 @@
+/* Vortex Menu: drain button bottom-centre, list above it; the swirl is drawn round the drain. */
+@import url('_nav.css');
+.sp-vtx .sp-nv__burger { position: absolute; bottom: 3.2em; left: 50%; margin-left: -1.6em; background: var(--sp-accent); }
+.sp-vtx .sp-nv__burger > i { background: var(--color-bone); }
+.sp-vtx__menu { position: absolute; top: 1.4em; left: 50%; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5em; width: 26em; translate: -50% 0; }
+.sp-vtx__item a { display: block; padding: 0.5em 1em; letter-spacing: 0.08em; text-transform: uppercase; background: var(--color-bone); border: 1.5px solid var(--color-ink); border-radius: 2em; box-shadow: 0.15em 0.15em 0 var(--color-ink); }
+.sp-vtx__item a:hover { color: var(--color-bone); background: var(--sp-accent); }
+.sp-vtx__swirl { position: absolute; bottom: 4.8em; left: 50%; width: 12em; height: 12em; margin: 0 0 -6em -6em; overflow: visible; pointer-events: none; }
+.sp-vtx__swirl path { fill: none; stroke: var(--sp-accent); stroke-width: 2.5; stroke-linecap: round; opacity: 0.6; }
