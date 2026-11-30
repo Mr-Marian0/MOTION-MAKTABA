@@ -1,0 +1,5 @@
+/* Swarm Navbar: specks are placed by translate() from the bar's top-left corner. */
+@import url('_nav.css');
+.sp-swm__flock { position: absolute; inset: 0; pointer-events: none; }
+.sp-swm__flock i { position: absolute; top: 0; left: 0; width: 0.4em; height: 0.4em; margin: -0.2em; background: var(--sp-accent); border: 1px solid var(--color-ink); border-radius: 50%; }
+.sp-swm .sp-nv__links a[aria-current] { text-decoration: underline 2px var(--sp-accent); text-underline-offset: 0.3em; }

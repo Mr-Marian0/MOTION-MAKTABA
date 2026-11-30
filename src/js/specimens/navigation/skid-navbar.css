@@ -1,0 +1,7 @@
+/* Skid Navbar: the car is a pill behind the links; the marks are two thin lines under it. */
+@import url('_nav.css');
+.sp-skid__car, .sp-skid__marks { position: absolute; left: 0; pointer-events: none; }
+.sp-skid__car { top: 50%; z-index: 0; height: 2.2em; margin-top: -1.1em; background: var(--sp-accent); border-radius: 1.1em; }
+.sp-skid__marks { bottom: 0.45em; height: 0.35em; border-block: 2px solid var(--color-ink); visibility: hidden; }
+.sp-skid .sp-nv__links a { transition: color 0.3s 0.4s; }
+.sp-skid .sp-nv__links a[aria-current] { color: var(--color-bone); }

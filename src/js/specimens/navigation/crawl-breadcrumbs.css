@@ -1,0 +1,7 @@
+/* Crawl Breadcrumbs: the worm is an SVG arc drawn over the bottom strip of the crumb bar. */
+@import url('_nav.css');
+.sp-crawl__wrap { position: relative; }
+.sp-crawl .sp-nv__crumbs { padding-bottom: 2.4em; }
+.sp-crawl__svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.sp-crawl__body { fill: none; stroke: var(--sp-accent); stroke-width: 0.5em; stroke-linecap: round; }
+.sp-crawl__head { fill: var(--color-ink); }

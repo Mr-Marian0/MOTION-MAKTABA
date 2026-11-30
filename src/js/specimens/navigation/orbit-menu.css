@@ -1,0 +1,11 @@
+/* Orbit Menu: button, ring and path all share the stage's centre; moons are placed by x/y from it. */
+@import url('_nav.css');
+.sp-orb { display: grid; place-items: center; }
+.sp-orb > * { grid-area: 1 / 1; }
+.sp-orb .sp-nv__burger { width: 4em; height: 4em; background: var(--sp-accent); }
+.sp-orb .sp-nv__burger > i { background: var(--color-bone); }
+.sp-orb__ring { position: relative; z-index: 5; width: 0; height: 0; }
+.sp-orb__moon { position: absolute; top: 0; left: 0; translate: -50% -50%; }
+.sp-orb__moon a { display: block; padding: 0.45em 0.9em; white-space: nowrap; letter-spacing: 0.08em; text-transform: uppercase; background: var(--color-bone); border: 1.5px solid var(--color-ink); border-radius: 2em; box-shadow: 0.15em 0.15em 0 var(--color-ink); }
+.sp-orb__moon a:hover { color: var(--color-bone); background: var(--sp-accent); }
+.sp-orb__path { width: 15em; aspect-ratio: 1; border: 1.5px dashed rgb(17 17 17 / 0.3); border-radius: 50%; visibility: hidden; pointer-events: none; }

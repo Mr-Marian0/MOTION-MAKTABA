@@ -1,0 +1,9 @@
+/* Dive Dropdown */
+@import url('_nav.css');
+.sp-dive .sp-nv__links { align-items: center; }
+.sp-dive__has { position: relative; }
+.sp-dive .sp-nv__trigger em { display: inline-block; font-style: normal; color: var(--sp-accent); }
+.sp-dive__menu { position: absolute; top: calc(100% + 1.2em); left: -1em; z-index: 5; overflow: hidden; transform-origin: 50% 0%; }
+.sp-dive__menu li { transform-origin: 0% 50%; }
+.sp-dive__menu a { text-transform: none; }
+.sp-dive__menu a:hover { color: var(--color-bone); background: var(--sp-accent); }

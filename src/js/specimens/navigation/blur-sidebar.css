@@ -1,0 +1,6 @@
+/* Blur Sidebar: the highlight sits behind the links, placed by y from the sidebar's top. */
+@import url('_nav.css');
+.sp-mbl__hl { position: absolute; top: 0; right: 1em; left: 1em; z-index: 0; background: var(--sp-accent); border-radius: 0.3em; pointer-events: none; }
+.sp-mbl__hl--ghost { background: rgb(17 17 17 / 0.08); visibility: hidden; }
+.sp-mbl .sp-nv__side a { transition: color 0.2s; }
+.sp-mbl .sp-nv__side a[aria-current] { color: var(--color-bone); transition-delay: 0.15s; }

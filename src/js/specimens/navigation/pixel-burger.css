@@ -1,0 +1,9 @@
+/* Pixel Burger: 7×7 grid of 0.34em cells; pixels are placed by x/y from the grid's corner. */
+@import url('_nav.css');
+.sp-pxb { display: grid; grid-template-columns: auto auto; place-content: center; align-items: start; gap: 1.4em; }
+.sp-pxb__btn { display: grid; place-items: center; width: 4.4em; height: 4.4em; padding: 0; background: var(--color-bone); border: 1.5px solid var(--color-ink); border-radius: 0.4em; box-shadow: 0.25em 0.25em 0 var(--color-ink); cursor: pointer; }
+.sp-pxb__grid { position: relative; width: calc(0.34em * 7); height: calc(0.34em * 7); }
+.sp-pxb__grid i { position: absolute; top: 0; left: 0; width: 0.34em; height: 0.34em; background: var(--sp-accent); }
+.sp-pxb__menu { display: grid; gap: 0.35em; min-width: 10em; }
+.sp-pxb__menu a { display: block; padding: 0.5em 0.9em; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-bone); background: var(--sp-accent); border-radius: 0.2em; }
+.sp-pxb__menu a:hover { color: var(--sp-accent); background: var(--color-kraft-core); }

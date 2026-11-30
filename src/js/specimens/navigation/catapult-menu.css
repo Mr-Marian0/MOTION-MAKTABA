@@ -1,0 +1,7 @@
+/* Catapult Menu: button bottom-left, landing column top-right. */
+@import url('_nav.css');
+.sp-cat .sp-nv__burger { position: absolute; bottom: 3em; left: 2.4em; background: var(--sp-accent); }
+.sp-cat .sp-nv__burger > i { background: var(--color-bone); }
+.sp-cat__menu { position: absolute; top: 1.4em; right: 2.4em; display: grid; justify-items: end; gap: 0.45em; }
+.sp-cat__item { display: inline-block; padding: 0.5em 1em; letter-spacing: 0.08em; text-transform: uppercase; background: var(--color-bone); border: 1.5px solid var(--color-ink); border-radius: 2em; box-shadow: 0.18em 0.18em 0 var(--color-ink); transform-origin: 50% 100%; }
+.sp-cat__item:hover { background: var(--color-kraft-core); }

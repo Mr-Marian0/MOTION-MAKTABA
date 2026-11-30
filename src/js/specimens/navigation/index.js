@@ -19,5 +19,31 @@ export default [
   'paper-tabs',
   'sticky-index',
   'book-tabs', // builds on paper-tabs
+  // One per motion-effect family, in taxonomy order (shared bits: _nav.js + _nav.css)
+  'displace-navbar', // Deformation
+  'extend-breadcrumbs', // Scaling
+  'wrap-sidebar', // Folding
+  'break-pagination', // Fragmentation
+  'liquefy-tabs', // Phase-change
+  'skid-navbar', // Sliding
+  'catapult-menu', // Rising
+  'dive-dropdown', // Falling
+  'crawl-breadcrumbs', // Locomotion
+  'glide-sidebar', // Floating
+  'ballistic-pagination', // Path-following
+  'corkscrew-navbar', // Rotating
+  'orbit-menu', // Orbiting
+  'cam-tabs', // Mechanical-motion
+  'damped-tabs', // Oscillating
+  'ricochet-navbar', // Bouncing
+  'chain-dropdown', // Physics-based-motion
+  'follow-menu', // Secondary-motion
+  'swarm-navbar', // Particle-motion
+  'brownian-pagination', // Procedural-motion
+  'blur-sidebar', // Motion-trail
+  'pluck-breadcrumbs', // Wave-propagation
+  'turbulence-dropdown', // Fluid-flow
+  'holo-tabs', // Light-effect
+  'pixel-burger', // Glitching
 ];
 // Add new ids at the END so existing card numbers (used as >Element>N) never shift.

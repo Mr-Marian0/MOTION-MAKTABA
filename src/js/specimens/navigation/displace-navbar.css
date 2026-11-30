@@ -1,0 +1,5 @@
+/* Displace Navbar */
+@import url('_nav.css');
+.sp-dsp .sp-nv__links { padding: 0.2em 0; }
+.sp-dsp .sp-nv__links a { transform-origin: 50% 70%; }
+.sp-dsp .sp-nv__links a[aria-current]::after { content: ''; position: absolute; right: 0; bottom: -0.2em; left: 0; height: 3px; background: var(--sp-accent); border-radius: 1em; }

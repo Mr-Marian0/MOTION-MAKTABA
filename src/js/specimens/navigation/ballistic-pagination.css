@@ -1,0 +1,7 @@
+/* Ballistic Pagination: the shot rests on the pill's top edge; the SVG shares the pill's origin and overflows upward. */
+@import url('_nav.css');
+.sp-bal { padding-top: 5em; }
+.sp-bal__svg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.sp-bal__arc { fill: none; stroke: var(--sp-accent); stroke-width: 2; stroke-dasharray: 0.1 7; stroke-linecap: round; opacity: 0; transition: opacity 0.25s; }
+.sp-bal__arc.is-on { opacity: 0.8; }
+.sp-bal__shot { position: absolute; top: 0; left: 0; z-index: 3; width: 0.9em; height: 0.9em; margin: -0.95em 0 0 -0.45em; background: radial-gradient(circle at 35% 35%, var(--color-kraft-core), var(--sp-accent) 55%); border: 1.5px solid var(--color-ink); border-radius: 50%; pointer-events: none; }

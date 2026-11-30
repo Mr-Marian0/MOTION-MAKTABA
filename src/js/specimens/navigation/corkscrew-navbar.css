@@ -1,0 +1,5 @@
+/* Corkscrew Navbar */
+@import url('_nav.css');
+.sp-cork .sp-bar { overflow: hidden; }
+.sp-cork .sp-nv__links a { backface-visibility: visible; }
+.sp-cork .sp-nv__links a[aria-current] { color: var(--sp-accent); box-shadow: inset 0 -2px 0 var(--sp-accent); }

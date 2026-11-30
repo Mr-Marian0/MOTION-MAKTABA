@@ -1,0 +1,11 @@
+/* Follow Menu */
+@import url('_nav.css');
+.sp-flw { overflow: hidden; }
+.sp-flw__page { padding: 1.6em 6em 1.6em 1.6em; }
+.sp-flw__page .sp-logo { display: block; margin-bottom: 1em; }
+.sp-flw .sp-nv__burger { position: absolute; top: 1.1em; right: 1.4em; z-index: 6; }
+.sp-flw__panel { position: absolute; top: 0; right: 0; bottom: 0; z-index: 5; display: grid; align-content: center; width: 55%; padding: 2em 2.4em; background: var(--sp-accent); }
+.sp-flw__panel ul { display: grid; gap: 0.4em; }
+.sp-flw__item { transform-origin: 0% 100%; }
+.sp-flw__item a { font: italic 400 2.2em/1.15 var(--font-display); color: var(--color-bone); }
+.sp-flw__item a:hover { color: var(--color-kraft-core); }

@@ -1,0 +1,6 @@
+/* Extend Breadcrumbs: each hidden level is a clipped <li> whose width grows from 0 to auto. */
+@import url('_nav.css');
+.sp-ext__more, .sp-ext__seg { display: inline-flex; align-items: center; overflow: hidden; }
+.sp-ext__seg a { transform-origin: 0% 50%; }
+.sp-ext__dots { padding: 0.1em 0.5em; font-weight: 700; color: var(--color-bone); background: var(--sp-accent); border-radius: 1em; }
+.sp-ext .sp-nv__crumbs a[aria-current] { box-shadow: inset 0 -3px 0 var(--sp-accent); }

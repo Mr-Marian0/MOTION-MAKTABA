@@ -1,0 +1,7 @@
+/* Pluck Breadcrumbs: the string runs along the bottom strip of the crumb bar, peg to peg. */
+@import url('_nav.css');
+.sp-plk__wrap { position: relative; }
+.sp-plk .sp-nv__crumbs { padding-bottom: 2.2em; }
+.sp-plk__svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.sp-plk__string { fill: none; stroke: var(--sp-accent); stroke-width: 2; stroke-linejoin: round; }
+.sp-plk__peg { fill: var(--color-ink); }

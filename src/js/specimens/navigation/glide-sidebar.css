@@ -1,0 +1,8 @@
+/* Glide Sidebar: the plane flies in the strip left of the links. */
+@import url('_nav.css');
+.sp-gld .sp-nv__side { padding-left: 2.6em; }
+.sp-gld__plane { position: absolute; top: 0; left: 0.7em; width: 1.8em; height: 1.2em; margin-top: -0.6em; pointer-events: none; }
+.sp-gld__plane svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.sp-gld__plane path { fill: var(--color-bone); stroke: var(--sp-accent); stroke-width: 1.2; stroke-linejoin: round; }
+.sp-gld__plane path + path { fill: var(--sp-accent); }
+.sp-gld .sp-nv__side a[aria-current] { color: var(--sp-accent); }

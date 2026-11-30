@@ -1,0 +1,48 @@
+/* Shared looks for the Navigation designs added one per motion-effect family (see index.js).
+   Every rule is in :where() (zero specificity), so a design's own rules always win and a later
+   copy of this file (each design @imports it) never overrides them. */
+:where(.sp-nv) { user-select: none; }
+:where(.sp-nv--center) { display: grid; place-content: center; justify-items: center; gap: 1.4em; }
+:where(.sp-nv [hidden]) { display: none !important; }
+:where(.sp-nv__plain) { padding: 0; font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+
+/* Links in a .sp-bar */
+:where(.sp-nv__links) { position: relative; display: flex; gap: 1.3em; }
+:where(.sp-nv__links a) { position: relative; z-index: 1; display: inline-block; padding: 0.3em 0; }
+:where(.sp-nv__links a[aria-current]) { font-weight: 700; }
+
+/* Dropdown / pop-out menu */
+:where(.sp-nv__menu) { display: grid; min-width: 11em; background: var(--color-bone); border: 1.5px solid var(--color-ink); border-radius: 0.4em; box-shadow: 0.25em 0.25em 0 var(--color-ink); }
+:where(.sp-nv__menu a) { display: block; padding: 0.65em 1em; letter-spacing: 0.06em; }
+:where(.sp-nv__menu li + li a) { border-top: 1px solid rgb(17 17 17 / 0.15); }
+:where(.sp-nv__menu a:hover) { background: var(--color-kraft-core); }
+:where(.sp-nv__trigger) { display: inline-flex; gap: 0.35em; align-items: center; letter-spacing: 0.1em; text-transform: uppercase; }
+
+/* Sidebar + the page beside it */
+:where(.sp-nv__side) { position: absolute; top: 0; bottom: 0; left: 0; z-index: 2; display: grid; align-content: start; gap: 0.25em; width: 13em; padding: 1.4em 1em; background: var(--color-bone); border-right: 1.5px solid var(--color-ink); }
+:where(.sp-nv__side b) { margin: 0 0 0.6em 0.8em; font-size: 0.8em; letter-spacing: 0.2em; text-transform: uppercase; opacity: 0.6; }
+:where(.sp-nv__side a) { position: relative; z-index: 1; display: block; padding: 0.55em 0.8em; letter-spacing: 0.06em; border-radius: 0.3em; }
+:where(.sp-nv__side a[aria-current]) { font-weight: 700; }
+:where(.sp-nv__page) { position: absolute; inset: 0 0 0 13em; padding: 1.8em 1.6em; }
+
+/* Pagination pill */
+:where(.sp-nv__pill) { position: relative; display: flex; align-items: center; gap: 0.4em; padding: 0.55em; background: var(--color-bone); border: 1.5px solid var(--color-ink); border-radius: 3em; box-shadow: 0.25em 0.25em 0 var(--color-ink); }
+:where(.sp-nv__pg) { position: relative; z-index: 2; width: 2.4em; height: 2.4em; padding: 0; font: inherit; color: inherit; background: none; border: 0; border-radius: 50%; cursor: pointer; }
+:where(.sp-nv__pg[aria-current]) { font-weight: 700; }
+
+/* Tabs */
+:where(.sp-nv__tabs) { position: relative; display: flex; gap: 0.3em; }
+:where(.sp-nv__tab) { position: relative; z-index: 2; padding: 0.7em 1.1em; font: inherit; letter-spacing: 0.1em; text-transform: uppercase; color: inherit; background: none; border: 0; cursor: pointer; }
+:where(.sp-nv__tab[aria-selected='true']) { font-weight: 700; }
+:where(.sp-nv__sheet) { display: grid; align-content: start; gap: 0.5em; width: 24em; min-height: 8em; padding: 1.1em 1.3em; background: var(--color-bone); border: 1.5px solid var(--color-ink); border-radius: 0.4em; box-shadow: 0.25em 0.25em 0 var(--color-ink); }
+:where(.sp-nv__sheet b) { font: 400 1.4em/1.1 var(--font-display); }
+
+/* Breadcrumbs */
+:where(.sp-nv__crumbs) { position: relative; display: flex; align-items: center; gap: 0.2em; padding: 0.7em 1.1em; white-space: nowrap; background: var(--color-bone); border: 1.5px solid var(--color-ink); border-radius: 0.4em; box-shadow: 0.25em 0.25em 0 var(--color-ink); }
+:where(.sp-nv__crumbs a) { position: relative; z-index: 1; display: inline-block; padding: 0.3em 0.4em; letter-spacing: 0.06em; }
+:where(.sp-nv__crumbs a[aria-current]) { font-weight: 700; }
+:where(.sp-nv__sep) { padding: 0 0.15em; opacity: 0.45; }
+
+/* Round hamburger button */
+:where(.sp-nv__burger) { position: relative; z-index: 4; display: grid; place-content: center; gap: 0.32em; width: 3.2em; height: 3.2em; padding: 0; background: var(--color-bone); border: 1.5px solid var(--color-ink); border-radius: 50%; box-shadow: 0.2em 0.2em 0 var(--color-ink); cursor: pointer; }
+:where(.sp-nv__burger > i) { display: block; width: 1.3em; height: 2px; background: var(--color-ink); border-radius: 1px; }

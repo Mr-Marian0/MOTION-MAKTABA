@@ -1,0 +1,19 @@
+/* Holo Tabs: the foil is a large pastel-rainbow gradient whose position follows --hx/--hy (set on the tablist);
+   the glint is a bright band at --glint. */
+@import url('_nav.css');
+@property --glint { syntax: '<percentage>'; inherits: false; initial-value: -60%; }
+.sp-holo .sp-nv__tabs { gap: 0.5em; }
+.sp-holo .sp-nv__tab { border: 1.5px solid var(--color-ink); border-radius: 0.4em; background: var(--color-bone); }
+.sp-holo .sp-nv__tab[aria-selected='true'] {
+  overflow: hidden;
+  background:
+    linear-gradient(105deg, transparent calc(var(--glint) - 12%), rgb(255 255 255 / 0.85) var(--glint), transparent calc(var(--glint) + 12%)),
+    linear-gradient(125deg, #f3c5c5, #f6e3a8, #c6ecc6, #b9dcf2, #d7c4f2, #f3c5c5, #f6e3a8, #c6ecc6) var(--hx, 50%) var(--hy, 50%) / 400% 400%,
+    var(--color-bone);
+  box-shadow: 0.18em 0.18em 0 var(--color-ink);
+}
+/* The tab is its own stacking context (z-index), so z-index:-1 layers sit over its background but under its label. */
+.sp-holo .sp-nv__tab[aria-selected='true']::before,
+.sp-holo .sp-nv__tab[aria-selected='true']::after { content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+.sp-holo .sp-nv__tab[aria-selected='true']::before { background: var(--color-bone); opacity: calc(1 - var(--sp-vivid, 0.6)); }
+.sp-holo .sp-nv__tab[aria-selected='true']::after { background: repeating-linear-gradient(60deg, rgb(255 255 255 / 0.25) 0 2px, transparent 2px 6px); }

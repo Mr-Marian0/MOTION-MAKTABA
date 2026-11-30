@@ -1,0 +1,5 @@
+/* Brownian Pagination */
+@import url('_nav.css');
+.sp-brw .sp-nv__pill { gap: 0.8em; padding: 0.8em 1.2em; }
+.sp-brw .sp-nv__pg { border: 1.5px solid var(--color-ink); background: var(--color-bone); transition: background-color 0.3s, color 0.3s, scale 0.3s; }
+.sp-brw .sp-nv__pg[aria-current] { color: var(--color-bone); background: var(--sp-accent); scale: 1.15; }

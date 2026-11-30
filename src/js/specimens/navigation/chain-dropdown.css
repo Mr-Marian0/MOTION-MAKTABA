@@ -1,0 +1,11 @@
+/* Chain Dropdown: every plate is nested in the one above and hangs from its top centre, so rotations add up down the chain. */
+@import url('_nav.css');
+.sp-chn .sp-nv__links { align-items: center; }
+.sp-chn__has { position: relative; }
+.sp-chn .sp-nv__trigger em { display: inline-block; font-style: normal; }
+.sp-chn__chain { position: absolute; top: calc(100% + 1.3em); left: 50%; z-index: 5; width: 9em; margin-left: -4.5em; }
+.sp-chn__plate { position: relative; transform-origin: 50% -0.6em; }
+.sp-chn__plate .sp-chn__plate { position: absolute; top: calc(100% + 0.6em); left: 0; width: 100%; }
+.sp-chn__plate::before { content: ''; position: absolute; bottom: 100%; left: 50%; width: 0.5em; height: 1em; margin: 0 0 -0.25em -0.25em; border: 2px solid var(--color-umber); border-radius: 1em; }
+.sp-chn__plate > a { display: block; padding: 0.5em 0.8em; text-align: center; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-bone); background: var(--sp-accent); border: 1.5px solid var(--color-ink); border-radius: 0.35em; box-shadow: 0.15em 0.15em 0 var(--color-ink); }
+.sp-chn__plate > a:hover { color: var(--color-ink); background: var(--color-kraft-core); }

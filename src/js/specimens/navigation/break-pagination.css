@@ -1,0 +1,10 @@
+/* Break Pagination: four quarter-circles make the disc; each is moved on its own. */
+@import url('_nav.css');
+.sp-brk__mark { position: absolute; top: 0.55em; left: 0; z-index: 1; display: grid; grid-template-columns: 1.2em 1.2em; width: 2.4em; height: 2.4em; pointer-events: none; }
+.sp-brk__mark i { background: var(--sp-accent); }
+.sp-brk__mark i:nth-child(1) { border-radius: 100% 0 0 0; }
+.sp-brk__mark i:nth-child(2) { border-radius: 0 100% 0 0; }
+.sp-brk__mark i:nth-child(3) { border-radius: 0 0 0 100%; }
+.sp-brk__mark i:nth-child(4) { border-radius: 0 0 100% 0; }
+.sp-brk .sp-nv__pg { transition: color 0.3s; }
+.sp-brk .sp-nv__pg[aria-current] { color: var(--color-bone); transition-delay: 0.45s; }

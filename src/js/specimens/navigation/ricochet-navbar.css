@@ -1,0 +1,6 @@
+/* Ricochet Navbar: ball and sparks are placed by x/y from the bar's top-left inner corner. */
+@import url('_nav.css');
+.sp-rco .sp-bar { padding-block: 1.3em; }
+.sp-rco__ball, .sp-rco__spark { position: absolute; top: 0; left: 0; pointer-events: none; }
+.sp-rco__ball { width: 0.75em; height: 0.75em; background: var(--sp-accent); border: 1.5px solid var(--color-ink); border-radius: 50%; }
+.sp-rco__spark { width: 1em; height: 1em; margin: -0.5em; border: 2px solid var(--sp-accent); border-radius: 50%; }

@@ -1,0 +1,8 @@
+/* Liquefy Tabs: blob + drop sit in a goo-filtered layer behind the tab buttons; the filter is on only while it flows. */
+@import url('_nav.css');
+.sp-liq .sp-nv__tabs { padding: 0.4em; background: var(--color-bone); border: 1.5px solid var(--color-ink); border-radius: 0.6em; box-shadow: 0.25em 0.25em 0 var(--color-ink); }
+.sp-liq__goo { position: absolute; inset: 0.4em 0; pointer-events: none; }
+.sp-liq__blob { position: absolute; top: 0; bottom: 0; left: 0; display: block; width: 0; background: var(--sp-accent); border-radius: 0.3em; transform-origin: 50% 100%; }
+.sp-liq__drop { position: absolute; bottom: 0; left: -0.5em; width: 1em; height: 1em; background: var(--sp-accent); border-radius: 50%; visibility: hidden; }
+.sp-liq .sp-nv__tab { transition: color 0.3s 0.4s; }
+.sp-liq .sp-nv__tab[aria-selected='true'] { color: var(--color-bone); }

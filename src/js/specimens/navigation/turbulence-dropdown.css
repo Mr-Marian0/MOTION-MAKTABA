@@ -1,0 +1,8 @@
+/* Turbulence Dropdown: the SVG noise filter is applied to the menu only while it moves. */
+@import url('_nav.css');
+.sp-trb .sp-nv__links { align-items: center; }
+.sp-trb__has { position: relative; }
+.sp-trb .sp-nv__trigger em { display: inline-block; font-style: normal; }
+.sp-trb__menu { position: absolute; top: calc(100% + 1.2em); left: -1em; z-index: 5; transform-origin: 30% 0%; }
+.sp-trb__menu a { text-transform: none; }
+.sp-trb__menu a:hover { color: var(--color-bone); background: var(--sp-accent); }
