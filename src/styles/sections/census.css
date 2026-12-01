@@ -1,0 +1,158 @@
+/* ==========================================================================
+   CENSUS — inside Section 2 (Collection), between the header and the rows.
+   Left: a plain Category | Effects table. Right: the total on a kraft plate.
+   Rendered and animated by src/js/sections/census.js.
+   ========================================================================== */
+
+.census {
+  display: grid;
+  gap: clamp(3rem, 6vw, 6rem);
+  align-items: center;
+  max-width: 90rem;
+  margin: 0 auto clamp(4.5rem, 9vw, 8rem);
+}
+@media (min-width: 900px) {
+  .census { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+}
+
+/* ---- Table ---- */
+.census__folio {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+  color: var(--color-kraft-deep);
+}
+.census__folio::after {
+  content: "";
+  flex: 0 0 4rem;
+  height: 1px;
+  background: currentColor;
+}
+
+.census__table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.census__table th,
+.census__table td {
+  padding: 0;
+  text-align: left;
+  font-weight: 400;
+}
+.census__table thead th {
+  padding: 0 0.9rem 0.8rem;
+  font: 500 0.68rem/1 var(--font-mono);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--color-kraft-deep);
+  border-bottom: 1px solid var(--color-ink);
+}
+.census__table thead th:last-child,
+.census__table td { text-align: right; }
+
+.census__table tbody tr {
+  border-bottom: 1px solid rgb(110 79 51 / 0.25);
+  transition: background-color var(--dur-fast), color var(--dur-fast);
+}
+.census__table tbody th a,
+.census__table tbody th:not(:has(a)) {
+  display: block;
+  padding: 0.85rem 0.9rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.05rem, 1.5vw, 1.3rem);
+  color: inherit;
+  text-decoration: none;
+}
+.census__table tbody td {
+  padding: 0.85rem 0.9rem;
+  font: 500 0.95rem/1 var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hovered / focused category: inked, like the drawer tags. */
+.census__table tbody tr.is-active {
+  color: var(--color-bone);
+  background: var(--color-ink);
+}
+.census__table tbody th a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -4px;
+}
+
+/* Total row */
+.census__table .census__sum {
+  border-top: 1px solid var(--color-ink);
+  border-bottom: 0;
+}
+.census__table .census__sum th {
+  font: 500 0.68rem/1 var(--font-mono);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--color-kraft-deep);
+}
+.census__table .census__sum td { font-weight: 700; }
+
+/* ---- Plate with the total ---- */
+.census__plate {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 0.6rem;
+  margin: 0;
+  padding: clamp(2.5rem, 5vw, 4rem) clamp(1rem, 3vw, 2.5rem);
+  text-align: center;
+  border-radius: 3px;
+  rotate: -2deg; /* separate from `transform`, which GSAP animates */
+  box-shadow: 0 1px 0 rgb(62 44 31 / 0.3), 0 14px 22px rgb(17 17 17 / 0.2);
+  transition: rotate var(--dur-base) var(--ease-settle), box-shadow var(--dur-base) var(--ease-settle);
+}
+.census.is-focused .census__plate,
+.census__plate:hover {
+  rotate: 0deg;
+  box-shadow: 0 1px 0 rgb(62 44 31 / 0.3), 0 26px 32px rgb(17 17 17 / 0.26);
+}
+
+.census__tape {
+  position: absolute;
+  top: -1rem;
+  left: 50%;
+  width: 7.5rem;
+  transform: translateX(-50%) rotate(3deg);
+}
+
+.census__label {
+  min-height: 1em;
+  color: var(--color-ink);
+}
+
+.census__total {
+  padding: 0 0.1em;
+  font: italic 400 clamp(6.5rem, 17vw, 15rem) / 0.9 var(--font-display);
+  font-variation-settings: "opsz" 144, "SOFT" 30;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.05em;
+  color: var(--color-ink);
+  background: none;
+  border: 0;
+  cursor: pointer;
+  transition: transform var(--dur-base) var(--ease-settle), color var(--dur-fast);
+}
+.census__total:hover { transform: scale(1.03); }
+.census__total:active { transform: scale(0.97); }
+.census__total:focus-visible {
+  outline: 2px solid var(--color-ink);
+  outline-offset: 6px;
+}
+.census.is-focused .census__total { color: var(--color-umber); }
+
+.census__note {
+  color: var(--color-ink);
+  opacity: 0.75;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .census__plate,
+  .census__total,
+  .census__table tbody tr { transition: none; }
+}

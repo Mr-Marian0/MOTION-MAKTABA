@@ -150,6 +150,30 @@
           </div>
         </header>
 
+        <!-- Census: a plain table of effects per category, and the total on its own plate.
+             Counts are read live from each drawer's index.js by src/js/sections/census.js. -->
+        <div class="census" data-section="census" role="region" aria-labelledby="census-title">
+          <div class="census__table-wrap">
+            <p class="census__folio folio" id="census-title">The census — effects on file</p>
+            <table class="census__table">
+              <thead>
+                <tr><th scope="col">Category</th><th scope="col">Effects</th></tr>
+              </thead>
+              <tbody data-census-rows></tbody>
+            </table>
+          </div>
+
+          <figure class="census__plate paper-kraft" data-census-plate>
+            <span class="census__tape tape" aria-hidden="true"></span>
+            <figcaption class="census__label folio" data-census-label>Total motion effects</figcaption>
+            <button class="census__total" type="button" data-census-recount aria-describedby="census-total-text">
+              <span data-census-num aria-hidden="true">000</span>
+              <span class="sr-only" id="census-total-text" data-census-sr>Total motion effects. Press to count again.</span>
+            </button>
+            <p class="census__note folio" data-census-note>Hover a category · tap the number to recount</p>
+          </figure>
+        </div>
+
         <ul class="collection__list" data-collection-grid aria-label="Component categories"></ul>
       </section>
     </main>
