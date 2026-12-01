@@ -1,0 +1,9 @@
+/* Cradle Radio: each option is a string with the dot as its ball and the label under it; it pivots at the top bar. */
+@import url('_bc.css');
+.sp-cradle__frame { padding-top: 0.4em; border-top: 0.35em solid var(--color-ink); border-radius: 0.2em; }
+.sp-cradle .sp-bc__radios { grid-auto-flow: column; gap: 0; }
+.sp-cradle .sp-bc__radio { flex-direction: column; gap: 0.4em; width: 2.6em; padding: 0; transform-origin: 50% -0.4em; }
+.sp-cradle .sp-bc__radio::before { content: ""; width: 2px; height: 4em; background: var(--color-ink); }
+.sp-cradle .sp-bc__dot { width: 2.4em; height: 2.4em; margin-top: -0.4em; background: radial-gradient(circle at 35% 35%, var(--color-bone), var(--color-paper-dark)); transition: background 0.3s; }
+.sp-cradle .sp-bc__radio[aria-checked="true"] .sp-bc__dot { background: radial-gradient(circle at 35% 35%, color-mix(in srgb, var(--sp-accent) 55%, var(--color-bone)), var(--sp-accent)); }
+.sp-cradle .sp-bc__label { font-size: 0.85em; }

@@ -1,0 +1,7 @@
+/* Recoil Button: the nose is a triangle on the right; ring and pellet start at its tip. */
+@import url('_bc.css');
+.sp-recoil__wrap { position: relative; display: flex; align-items: center; }
+.sp-recoil__btn { padding-right: 2.6em; clip-path: polygon(0 0, calc(100% - 1.2em) 0, 100% 50%, calc(100% - 1.2em) 100%, 0 100%); box-shadow: none; transform-origin: 0% 100%; }
+.sp-recoil__ring, .sp-recoil__shot { position: absolute; top: 50%; left: 100%; pointer-events: none; opacity: 0; visibility: hidden; }
+.sp-recoil__ring { width: 2em; height: 2em; margin: -1em 0 0 -1em; border: 2px solid var(--sp-accent); border-radius: 50%; }
+.sp-recoil__shot { width: 0.7em; height: 0.7em; margin-top: -0.35em; background: var(--sp-accent); border-radius: 50%; }

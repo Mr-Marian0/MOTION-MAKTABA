@@ -1,0 +1,14 @@
+/* Telescope Slider: the sleeves replace the plain fill. */
+@import url('_bc.css');
+.sp-tele .sp-bc__fill { display: none; }
+.sp-tele__tube {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  height: var(--h);
+  translate: 0 -50%;
+  background: linear-gradient(var(--sp-accent), color-mix(in srgb, var(--sp-accent) 70%, var(--color-ink)));
+  border: 1.5px solid var(--color-ink);
+  border-radius: 0.25em;
+}
+.sp-tele .sp-bc__thumb { z-index: 9; border-radius: 0.3em; width: 1.2em; height: 2.6em; }

@@ -1,0 +1,21 @@
+/* Weight Check: the weight sits on the box at y: 0 and is lifted to the drop height. */
+@import url('_bc.css');
+.sp-wt .sp-bc__check { margin-top: 5em; }
+.sp-wt__hang { position: absolute; bottom: 100%; left: 50%; pointer-events: none; }
+.sp-wt__rope { position: absolute; bottom: 1.7em; left: -1px; width: 2px; height: 12em; background: var(--color-kraft-deep); }
+.sp-wt__weight {
+  position: absolute;
+  bottom: 0;
+  left: -1.3em;
+  display: grid;
+  place-items: center;
+  width: 2.6em;
+  height: 2em;
+  font-size: 0.85em;
+  font-style: normal;
+  font-weight: 700;
+  color: var(--color-bone);
+  background: var(--sp-accent);
+  clip-path: polygon(18% 0, 82% 0, 100% 100%, 0 100%);
+}
+.sp-wt__dust { position: absolute; bottom: 0; left: 50%; width: 0.6em; height: 0.6em; margin-left: -0.3em; background: var(--color-kraft-core); border-radius: 50%; opacity: 0; pointer-events: none; }

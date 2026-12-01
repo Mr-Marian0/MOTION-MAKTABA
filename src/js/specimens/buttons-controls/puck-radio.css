@@ -1,0 +1,8 @@
+/* Puck Radio: options in a row on an icy strip; the puck sits on the chosen dot. */
+@import url('_bc.css');
+.sp-puck__ice { position: relative; padding: 1.2em 1.6em; background: linear-gradient(100deg, var(--color-bone), color-mix(in srgb, var(--sp-accent) 10%, var(--color-bone)) 60%, var(--color-bone)); border: 1.5px solid var(--color-ink); border-radius: 0.5em; }
+.sp-puck .sp-bc__radios { grid-auto-flow: column; gap: 2.2em; }
+.sp-puck .sp-bc__radio { flex-direction: column; gap: 0.6em; }
+.sp-puck__puck, .sp-puck__spray { position: absolute; top: 1.2em; left: 0; pointer-events: none; }
+.sp-puck__puck { width: 1.9em; height: 1.9em; margin-top: 0.2em; background: radial-gradient(circle, transparent 0.25em, var(--sp-accent) 0.27em); border: 0.2em solid var(--color-ink); border-radius: 50%; }
+.sp-puck__spray { top: 2em; width: 0.3em; height: 0.3em; background: var(--color-paper-core); border: 1px solid var(--sp-accent); border-radius: 50%; visibility: hidden; }

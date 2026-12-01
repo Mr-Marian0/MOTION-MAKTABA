@@ -1,0 +1,7 @@
+/* Piston Button: the cylinder sits in front of the rod, so the rod disappears into it. */
+@import url('_bc.css');
+.sp-piston__rig { position: relative; display: grid; justify-items: center; padding-bottom: 3.2em; }
+.sp-piston__head { position: relative; display: grid; justify-items: center; }
+.sp-piston__btn { z-index: 2; }
+.sp-piston__rod { width: 1em; height: 4.4em; margin-top: -0.4em; background: linear-gradient(90deg, var(--color-kraft-deep), var(--color-kraft-core) 45%, var(--color-kraft-deep)); border: 1.5px solid var(--color-ink); }
+.sp-piston__cyl { position: absolute; bottom: 0; z-index: 1; width: 4.2em; height: 4.6em; background: linear-gradient(90deg, var(--color-umber), var(--color-kraft) 40%, var(--color-umber)); border: 1.5px solid var(--color-ink); border-radius: 0.3em 0.3em 0.5em 0.5em; }

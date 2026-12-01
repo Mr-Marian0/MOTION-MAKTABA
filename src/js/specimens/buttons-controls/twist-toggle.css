@@ -1,0 +1,7 @@
+/* Twist Toggle */
+@import url('_bc.css');
+.sp-twist__ribbon { position: absolute; inset: 0; display: flex; overflow: hidden; border-radius: inherit; perspective: 12em; }
+.sp-twist__slice { flex: 1; background: var(--color-bone); }
+.sp-twist__slice.is-on { background: var(--sp-accent); }
+.sp-twist__slice + .sp-twist__slice { border-left: 1px solid rgb(17 17 17 / 0.08); }
+.sp-twist .sp-bc__knob { z-index: 1; background: var(--color-bone); border: 1.5px solid var(--color-ink); }

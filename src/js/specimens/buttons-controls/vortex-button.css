@@ -1,0 +1,9 @@
+/* Vortex Button: scraps are placed by transform from the button's center; the lid hinges on its left. */
+@import url('_bc.css');
+.sp-vortex__wrap { position: relative; display: grid; place-items: center; width: 12em; height: 12em; }
+.sp-vortex__field { position: absolute; top: 50%; left: 50%; pointer-events: none; }
+.sp-vortex__scrap { position: absolute; width: 0.9em; height: 0.65em; margin: -0.33em 0 0 -0.45em; background: var(--color-paper-core); border: 1px solid var(--color-kraft-deep); border-radius: 0.08em; }
+.sp-vortex__scrap:nth-child(3n) { width: 0.6em; height: 0.8em; background: var(--color-kraft-core); }
+.sp-vortex__btn { z-index: 1; }
+.sp-vortex__lid { position: absolute; top: 1.05em; left: 1.15em; width: 2.3em; height: 0.2em; background: currentColor; border-radius: 0.1em; transform-origin: 0 50%; }
+.sp-vortex__lid::after { content: ""; position: absolute; bottom: 100%; left: 50%; width: 0.6em; height: 0.25em; margin-left: -0.3em; border: 2px solid currentColor; border-bottom: 0; border-radius: 0.2em 0.2em 0 0; }

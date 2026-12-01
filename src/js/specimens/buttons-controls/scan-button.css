@@ -1,0 +1,9 @@
+/* Scan Button: grid and beam live in a clipped glass layer over the button face. */
+@import url('_bc.css');
+.sp-scan__btn { background: var(--color-ink); transition: background-color 0.4s; }
+.sp-scan__btn.is-done { background: var(--sp-accent); }
+.sp-scan__btn.is-done .sp-bc__txt::before { content: "✓ "; }
+.sp-scan__glass { position: absolute; inset: 0; overflow: hidden; border-radius: inherit; pointer-events: none; }
+.sp-scan__grid { position: absolute; inset: 0; background: linear-gradient(rgb(250 250 247 / 0.12) 1px, transparent 1px) 0 0 / 100% 0.5em, linear-gradient(90deg, rgb(250 250 247 / 0.12) 1px, transparent 1px) 0 0 / 0.5em 100%; opacity: 0; visibility: hidden; }
+.sp-scan__beam { position: absolute; top: 0; bottom: 0; left: -10%; width: 0.25em; background: var(--sp-accent); box-shadow: 0 0 0.6em 0.25em color-mix(in srgb, var(--sp-accent) 70%, transparent), -1.5em 0 1.5em 0 color-mix(in srgb, var(--sp-accent) 30%, transparent); opacity: 0; visibility: hidden; }
+.sp-scan__btn.is-done .sp-scan__beam { background: var(--color-bone); }

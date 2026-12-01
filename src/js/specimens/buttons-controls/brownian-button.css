@@ -1,0 +1,5 @@
+/* Brownian Button: the specks live in a clipped pool under the label. */
+@import url('_bc.css');
+.sp-brown__pool { position: absolute; inset: 0; overflow: hidden; border-radius: inherit; }
+.sp-brown__pool i { position: absolute; top: -0.15em; left: -0.15em; width: 0.3em; height: 0.3em; background: var(--color-kraft-core); border-radius: 50%; opacity: 0.75; }
+.sp-brown__pool i:nth-child(3n) { width: 0.2em; height: 0.2em; opacity: 0.5; }

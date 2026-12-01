@@ -1,0 +1,5 @@
+/* Glide FAB: actions start on the hub and are moved into place with transforms. */
+@import url('_fab-base.css');
+.sp-glide { --fab-x: 2em; --fab-y: 2em; }
+.sp-glide__act { position: absolute; display: grid; place-items: center; width: 2.8em; height: 2.8em; margin: -1.4em 0 0 -1.4em; padding: 0; color: var(--color-ink); background: var(--color-bone); border: 1.5px solid var(--color-ink); border-radius: 0.3em 50% 50% 50%; box-shadow: 0.15em 0.15em 0 var(--sp-accent); cursor: pointer; visibility: hidden; }
+.sp-glide__act span { font: italic 400 1.3em/1 var(--font-display); }

@@ -1,0 +1,9 @@
+/* Zoom Radio: each option clips its own ink, so the scaled dot becomes the pill.
+   The ink sits under the dot (z-index -1 inside the option's isolated stack), so the dot stays on top. */
+@import url('_bc.css');
+.sp-zoom .sp-bc__radio { position: relative; overflow: hidden; min-width: 14em; padding: 0.55em 1.2em 0.55em 0.6em; border: 1.5px solid var(--color-ink); border-radius: 2em; isolation: isolate; }
+.sp-zoom .sp-bc__dot::after { content: ""; width: 0.6em; height: 0.6em; background: var(--color-ink); border-radius: 50%; scale: 0; transition: scale 0.3s; }
+.sp-zoom .is-on .sp-bc__dot::after { scale: 1; }
+.sp-zoom__ink { position: absolute; inset: -1.5px; z-index: -1; background: var(--sp-accent); border-radius: 50%; }
+.sp-zoom .sp-bc__label { position: relative; transition: color 0.3s; }
+.sp-zoom .is-on .sp-bc__label { color: var(--color-bone); }

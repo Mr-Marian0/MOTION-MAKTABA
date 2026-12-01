@@ -1,0 +1,7 @@
+/* Gyro Button: rings are flat circles tilted in 3D; each carries a bead so the spin reads. */
+@import url('_bc.css');
+.sp-gyro__wrap { position: relative; display: grid; place-items: center; width: 10em; height: 10em; perspective: 30em; }
+.sp-gyro__ring { position: absolute; width: 8em; height: 8em; border: 2px solid var(--sp-accent); border-radius: 50%; pointer-events: none; }
+.sp-gyro__ring::after { content: ""; position: absolute; top: -0.35em; left: 50%; width: 0.7em; height: 0.7em; margin-left: -0.35em; background: var(--color-kraft); border: 1.5px solid var(--sp-accent); border-radius: 50%; }
+.sp-gyro__ring--b { width: 7em; height: 7em; border-style: dashed; }
+.sp-gyro__btn { z-index: 1; }

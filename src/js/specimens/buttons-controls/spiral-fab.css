@@ -1,0 +1,5 @@
+/* Spiral FAB: actions are centered on the hub and placed by transform. */
+@import url('_fab-base.css');
+.sp-spiral { --fab-x: 2.4em; --fab-y: 2.4em; }
+.sp-spiral__act { position: absolute; display: grid; place-items: center; width: 2.8em; height: 2.8em; margin: -1.4em 0 0 -1.4em; padding: 0; color: var(--color-bone); background: var(--sp-accent); border: 0; border-radius: 50%; cursor: pointer; visibility: hidden; }
+.sp-spiral__act span { font: italic 400 1.3em/1 var(--font-display); }

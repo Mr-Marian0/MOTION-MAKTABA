@@ -1,0 +1,7 @@
+/* Rocket FAB: actions stack in a column above the hub; the puffs sit at the hub. */
+@import url('_fab-base.css');
+.sp-rocket { --fab-x: 2.6em; --fab-y: 2em; }
+.sp-rocket__act { position: absolute; left: 0; display: grid; place-items: center; width: 2.8em; height: 2.8em; margin: 0 0 -1.4em -1.4em; padding: 0; color: var(--color-bone); background: var(--color-ink); border: 0; border-radius: 50% 50% 45% 45%; cursor: pointer; visibility: hidden; }
+.sp-rocket__act span { font: italic 400 1.3em/1 var(--font-display); }
+.sp-rocket__act:hover { background: var(--sp-accent); }
+.sp-rocket__puff { position: absolute; width: 1.2em; height: 1.2em; margin: -0.6em; background: var(--color-paper-dark); border: 1px solid rgb(17 17 17 / 0.2); border-radius: 50%; opacity: 0; pointer-events: none; }

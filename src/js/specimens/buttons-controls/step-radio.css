@@ -1,0 +1,9 @@
+/* Step Radio: the feet stand on the dot column (dot center = 0.95em + its border from the left). */
+@import url('_bc.css');
+.sp-step__wrap { position: relative; }
+.sp-step__feet { position: absolute; top: 0; left: calc(0.2em + 0.95em + 1.5px); pointer-events: none; }
+.sp-step__foot { position: absolute; top: -0.4em; width: 0.5em; height: 0.8em; background: var(--sp-accent); border-radius: 50% 50% 45% 45% / 60% 60% 40% 40%; }
+.sp-step__foot--l { left: -0.6em; }
+.sp-step__foot--r { left: 0.1em; }
+.sp-step__print { background: none; border: 1.5px dashed var(--sp-accent); }
+.sp-step .sp-bc__radio[aria-checked="true"] .sp-bc__dot { border-color: var(--sp-accent); }

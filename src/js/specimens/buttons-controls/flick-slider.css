@@ -1,0 +1,4 @@
+/* Flick Slider: a heavy puck of a handle with its value on top. */
+@import url('_bc.css');
+.sp-flick .sp-bc__thumb { width: 2.4em; height: 2.4em; background: var(--sp-accent); border-color: var(--color-ink); box-shadow: 0 0.2em 0 var(--color-ink); }
+.sp-flick__val { position: absolute; bottom: 120%; left: 50%; translate: -50% 0; font-size: 0.9em; }

@@ -1,0 +1,5 @@
+/* Magnet Check: the filings are placed by transform from the box center. */
+@import url('_bc.css');
+.sp-mag__field { position: absolute; top: 50%; left: 50%; pointer-events: none; }
+.sp-mag__bit { position: absolute; width: 0.7em; height: 0.16em; margin: -0.08em 0 0 -0.35em; background: var(--color-umber); border-radius: 0.1em; }
+.sp-mag__item[aria-checked="true"] .sp-bc__box { border-color: var(--sp-accent); }

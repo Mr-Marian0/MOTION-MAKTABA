@@ -1,0 +1,6 @@
+/* Buzz Button: the buzz marks are two short arcs either side of the bell. */
+@import url('_bc.css');
+.sp-buzz__wrap { display: flex; align-items: center; gap: 0.6em; }
+.sp-buzz__marks { width: 0.9em; height: 2.4em; border: 2px solid var(--sp-accent); border-block: 0; border-radius: 50%; opacity: 0; visibility: hidden; }
+.sp-buzz__marks--l { border-right: 0; }
+.sp-buzz__marks--r { border-left: 0; }

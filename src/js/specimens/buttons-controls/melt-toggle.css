@@ -1,0 +1,5 @@
+/* Melt Toggle: the track warms up when on. */
+@import url('_bc.css');
+.sp-melt .sp-bc__track { transition: background-color 0.6s; }
+.sp-melt__sw[aria-checked="true"] .sp-bc__track { background: color-mix(in srgb, var(--sp-accent) 18%, var(--color-bone)); }
+.sp-melt__knob { transform-origin: 50% 100%; }

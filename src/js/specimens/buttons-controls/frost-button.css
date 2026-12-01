@@ -1,0 +1,9 @@
+/* Frost Button: the crystal SVG is 10em wide around the 4.6em button (1 viewBox unit = 0.1em). */
+@import url('_bc.css');
+.sp-frost__wrap { position: relative; display: grid; place-items: center; }
+.sp-frost__ice { position: absolute; width: 10em; height: 10em; overflow: visible; fill: none; stroke: var(--sp-accent); stroke-width: 1.6; stroke-linecap: round; stroke-dasharray: 1; pointer-events: none; }
+.sp-frost__btn { transition: background-color 0.8s, color 0.8s; }
+.sp-frost__btn[aria-pressed="true"] { color: var(--sp-accent); background: color-mix(in srgb, var(--sp-accent) 14%, var(--color-bone)); outline: 1.5px solid var(--sp-accent); }
+.sp-frost__drip { position: absolute; top: 4.4em; left: calc(50% + var(--dx, 0em)); width: 0.35em; height: 0.55em; background: var(--sp-accent); border-radius: 50% 50% 50% 50% / 30% 30% 70% 70%; opacity: 0; visibility: hidden; }
+.sp-frost__drip:nth-of-type(1) { --dx: -1.2em; }
+.sp-frost__drip:nth-of-type(3) { --dx: 1em; }

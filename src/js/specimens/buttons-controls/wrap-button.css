@@ -1,0 +1,20 @@
+/* Wrap Button: the bands wrap past the edges, so the button must not clip them. */
+@import url('_bc.css');
+.sp-wrap__btn { padding: 1.4em 2.6em; }
+.sp-wrap__band {
+  position: absolute;
+  top: 50%;
+  left: -8%;
+  width: 116%;
+  height: 0.9em;
+  margin-top: -0.45em;
+  background: var(--color-kraft);
+  border-block: 1px solid var(--color-kraft-deep);
+  box-shadow: 0 0.15em 0.2em rgb(17 17 17 / 0.25);
+  rotate: var(--r);
+  transform-origin: left center;
+  pointer-events: none;
+}
+.sp-wrap__band:nth-child(2) { transform-origin: right center; }
+.sp-wrap__band:nth-child(3) { width: 0.9em; left: 50%; top: -12%; height: 124%; margin: 0 0 0 -0.45em; rotate: 0deg; transform-origin: center top; }
+.sp-wrap .sp-bc__txt { z-index: 1; }

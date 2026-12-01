@@ -1,0 +1,7 @@
+/* RGB Button: the colored copies sit exactly on the label and are only seen when shifted. */
+@import url('_bc.css');
+.sp-rgb__btn { justify-content: center; }
+.sp-rgb__ch { position: absolute; inset: 0; display: grid; place-items: center; opacity: 0; visibility: hidden; mix-blend-mode: screen; pointer-events: none; }
+.sp-rgb__ch--r { color: #b3412e; }
+.sp-rgb__ch--b { color: #2f4a6b; filter: brightness(1.8); }
+.sp-rgb .sp-bc__txt { z-index: 1; }

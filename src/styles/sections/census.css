@@ -16,20 +16,6 @@
 }
 
 /* ---- Table ---- */
-.census__folio {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  margin-bottom: 1.25rem;
-  color: var(--color-kraft-deep);
-}
-.census__folio::after {
-  content: "";
-  flex: 0 0 4rem;
-  height: 1px;
-  background: currentColor;
-}
-
 .census__table {
   width: 100%;
   border-collapse: collapse;
@@ -121,10 +107,16 @@
   transform: translateX(-50%) rotate(3deg);
 }
 
-.census__label {
-  min-height: 1em;
-  color: var(--color-ink);
+/* Plate text: cream white, larger and heavier so it reads clearly on the kraft. */
+.census__label,
+.census__note {
+  font-size: clamp(0.78rem, 1vw, 0.88rem);
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  color: var(--color-bone);
+  text-shadow: 0 1px 1px rgb(62 44 31 / 0.45);
 }
+.census__label { min-height: 1em; }
 
 .census__total {
   padding: 0 0.1em;
@@ -146,10 +138,7 @@
 }
 .census.is-focused .census__total { color: var(--color-umber); }
 
-.census__note {
-  color: var(--color-ink);
-  opacity: 0.75;
-}
+.census__note { font-weight: 600; }
 
 @media (prefers-reduced-motion: reduce) {
   .census__plate,

@@ -1,0 +1,8 @@
+/* Pendulum Toggle: the pin is --h above the track's middle; the arm hangs from it, the bob at its end. */
+@import url('_bc.css');
+.sp-pend .sp-bc__switch { margin-top: 3em; }
+.sp-pend__pin { position: absolute; top: calc(50% - var(--h, 2.6em)); left: 50%; z-index: 2; width: 0.6em; height: 0.6em; margin: -0.3em; background: var(--color-kraft); border: 1.5px solid var(--color-ink); border-radius: 50%; }
+.sp-pend__pin::before { content: ""; position: absolute; top: -0.4em; left: -1.4em; width: 3.4em; height: 0.25em; background: var(--color-ink); border-radius: 0.2em; }
+.sp-pend__arm { position: absolute; top: calc(50% - var(--h, 2.6em)); left: 50%; z-index: 1; width: 2px; margin-left: -1px; background: var(--color-ink); transform-origin: 50% 0; }
+.sp-pend__bob { position: absolute; bottom: -0.9em; left: 50%; width: 1.8em; height: 1.8em; margin-left: -0.9em; background: var(--sp-accent); border-radius: 50%; box-shadow: inset -0.25em -0.25em 0 rgb(0 0 0 / 0.25); }
+.sp-pend__sw[aria-checked="true"] .sp-bc__track { background: var(--color-kraft-core); }

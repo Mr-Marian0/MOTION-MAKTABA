@@ -1,0 +1,9 @@
+/* Sine Slider: the wave replaces the straight track and fill. */
+@import url('_bc.css');
+.sp-sine__rail { height: 6em; }
+.sp-sine__rail::before, .sp-sine .sp-bc__fill { display: none; }
+.sp-sine__wave { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.sp-sine__wave path { fill: none; stroke-width: 0.5em; stroke-linecap: round; stroke-linejoin: round; }
+.sp-sine__base { stroke: rgb(17 17 17 / 0.14); }
+.sp-sine__fill { stroke: var(--sp-accent); }
+.sp-sine .sp-bc__thumb { top: 0; border-radius: 0.35em; width: 1.3em; height: 2.1em; }

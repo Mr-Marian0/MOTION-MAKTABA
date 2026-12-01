@@ -1,0 +1,7 @@
+/* Ripple Radio: a pond with the options floating in a row; rings are centered on the chosen dot. */
+@import url('_bc.css');
+.sp-ripple__pond { position: relative; overflow: hidden; padding: 1.6em 1.8em 1.2em; background: color-mix(in srgb, var(--sp-accent) 10%, var(--color-bone)); border: 1.5px solid var(--color-ink); border-radius: 1.2em; }
+.sp-ripple .sp-bc__radios { grid-auto-flow: column; gap: 1.6em; }
+.sp-ripple .sp-bc__radio { flex-direction: column; gap: 0.6em; }
+.sp-ripple .sp-bc__radio[aria-checked="true"] .sp-bc__dot { background: var(--sp-accent); box-shadow: inset 0 0 0 0.3em var(--color-bone); }
+.sp-ripple__ring { position: absolute; width: 3em; height: 1.2em; margin: -0.6em 0 0 -1.5em; border: 1.5px solid var(--sp-accent); border-radius: 50%; opacity: 0; visibility: hidden; pointer-events: none; }

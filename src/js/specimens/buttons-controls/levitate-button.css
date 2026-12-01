@@ -1,0 +1,5 @@
+/* Levitate Button: a ground shadow replaces the hard paper shadow. */
+@import url('_bc.css');
+.sp-lev__wrap { position: relative; display: grid; justify-items: center; gap: 0.6em; }
+.sp-lev__btn { z-index: 1; box-shadow: none; }
+.sp-lev__shadow { width: 85%; height: 0.8em; background: radial-gradient(closest-side, rgb(17 17 17 / 0.55), transparent); opacity: 0.6; filter: blur(0px); }

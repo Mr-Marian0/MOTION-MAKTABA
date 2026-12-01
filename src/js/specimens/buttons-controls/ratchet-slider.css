@@ -1,0 +1,12 @@
+/* Ratchet Slider: the track is a toothed bar; the pawl hangs off the handle's back edge. */
+@import url('_bc.css');
+.sp-ratchet__rail::before {
+  height: 0.9em;
+  margin-top: -0.45em;
+  border-radius: 0;
+  background: repeating-linear-gradient(90deg, rgb(17 17 17 / 0.08) 0 calc(100% / var(--n) - 0.6em), var(--color-kraft-deep) calc(100% / var(--n) - 0.6em) calc(100% / var(--n)));
+  clip-path: polygon(0 35%, 100% 35%, 100% 100%, 0 100%);
+}
+.sp-ratchet .sp-bc__fill { height: 0.4em; margin-top: 0; border-radius: 0; }
+.sp-ratchet .sp-bc__thumb { width: 1.3em; height: 2.4em; border-radius: 0.25em; background: var(--sp-accent); border-color: var(--color-ink); }
+.sp-ratchet__pawl { position: absolute; bottom: 0.2em; right: 100%; width: 0.9em; height: 0.3em; background: var(--color-ink); border-radius: 0.15em 0 0 0.15em; transform-origin: 100% 50%; clip-path: polygon(0 100%, 100% 0, 100% 100%); }

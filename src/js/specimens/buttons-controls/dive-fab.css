@@ -1,0 +1,7 @@
+/* Dive FAB: actions land in a row to the right of the hub; each slot holds its splash ring. */
+@import url('_fab-base.css');
+.sp-dive { --fab-x: 2em; --fab-y: 2em; }
+.sp-dive__slot { position: absolute; bottom: 0; }
+.sp-dive__ring { position: absolute; width: 3em; height: 1em; margin: -0.5em 0 0 -1.5em; border: 2px solid var(--sp-accent); border-radius: 50%; opacity: 0; pointer-events: none; }
+.sp-dive__act { position: absolute; display: grid; place-items: center; width: 2.8em; height: 2.8em; margin: -1.4em 0 0 -1.4em; padding: 0; color: var(--color-bone); background: var(--sp-accent); border: 0; border-radius: 50%; cursor: pointer; visibility: hidden; }
+.sp-dive__act span { font: italic 400 1.3em/1 var(--font-display); }

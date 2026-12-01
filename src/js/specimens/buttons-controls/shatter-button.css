@@ -1,0 +1,7 @@
+/* Shatter Button: while broken the real face is hidden and only the shards (copies of it) show. */
+@import url('_bc.css');
+.sp-shat__shard { position: absolute; inset: 0; pointer-events: none; visibility: hidden; }
+.sp-shat__face { display: grid; place-items: center; width: 100%; height: 100%; background: var(--sp-accent); border-radius: 0.4em; }
+.sp-shat__btn.is-broken { background: transparent; box-shadow: none; }
+.sp-shat__btn.is-broken .sp-bc__txt { visibility: hidden; }
+.sp-shat__btn.is-broken .sp-shat__shard { visibility: visible; }

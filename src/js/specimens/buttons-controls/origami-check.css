@@ -1,0 +1,17 @@
+/* Origami Check: the box is the colored inside; the flaps are its paper cover. */
+@import url('_bc.css');
+.sp-ori__list { display: grid; gap: 1.1em; }
+.sp-ori .sp-bc__box { background: var(--sp-accent); perspective: 10em; }
+.sp-ori .sp-bc__box svg { stroke: var(--color-bone); }
+.sp-ori__tick { stroke-dasharray: 1; }
+.sp-ori__flap {
+  position: absolute;
+  top: -1.5px;
+  bottom: -1.5px;
+  width: calc(50% + 1.5px);
+  background: linear-gradient(90deg, var(--color-paper-core), var(--color-kraft-core));
+  border: 1.5px solid var(--color-ink);
+  backface-visibility: visible;
+}
+.sp-ori__flap--l { left: -1.5px; border-radius: 0.3em 0 0 0.3em; transform-origin: left center; }
+.sp-ori__flap--r { right: -1.5px; border-radius: 0 0.3em 0.3em 0; transform-origin: right center; background: linear-gradient(270deg, var(--color-paper-core), var(--color-kraft-core)); }

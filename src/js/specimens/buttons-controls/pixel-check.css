@@ -1,0 +1,6 @@
+/* Pixel Check: a 7×7 grid of 0.26em cells (1.82em) centered in the box. */
+@import url('_bc.css');
+.sp-pix__list { display: grid; gap: 1.1em; }
+.sp-pix .sp-bc__box { border-radius: 0; }
+.sp-pix__grid { position: relative; width: 1.82em; height: 1.82em; }
+.sp-pix__grid i { position: absolute; width: 0.26em; height: 0.26em; background: var(--sp-accent); outline: 0.5px solid var(--color-bone); visibility: hidden; }

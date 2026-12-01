@@ -1,0 +1,6 @@
+/* Eight Toggle: the knob flies outside the track, so nothing may clip it. */
+@import url('_bc.css');
+.sp-eight .sp-bc__knob { z-index: 1; }
+.sp-eight__guide { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; visibility: hidden; opacity: 0; }
+.sp-eight__guide path { fill: none; stroke: var(--sp-accent); stroke-width: 1.5; stroke-dasharray: 3 4; }
+.sp-eight__sw[aria-checked="true"] .sp-bc__track { background: color-mix(in srgb, var(--sp-accent) 15%, var(--color-bone)); }

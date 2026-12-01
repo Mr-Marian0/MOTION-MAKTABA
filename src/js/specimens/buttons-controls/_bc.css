@@ -1,0 +1,80 @@
+/* Shared looks for the Buttons & Controls designs added two per motion-effect family (see index.js).
+   Every rule is in :where() (zero specificity), so a design's own rules always win and a later
+   copy of this file (each design @imports it) never overrides them. */
+:where(.sp-bc) { display: grid; place-content: center; justify-items: center; gap: 1.6em; user-select: none; }
+:where(.sp-bc button) { font: inherit; color: inherit; cursor: pointer; }
+
+/* Primary button */
+:where(.sp-bc__btn) {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7em;
+  padding: 1.1em 2.2em;
+  font-size: 1.05em;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-bone);
+  background: var(--sp-accent, var(--color-ink));
+  border: 0;
+  border-radius: 0.4em;
+  box-shadow: 0.3em 0.3em 0 var(--color-kraft);
+}
+:where(.sp-bc__txt) { position: relative; display: inline-block; }
+
+/* Icon button */
+:where(.sp-bc__icon) {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 4.6em;
+  height: 4.6em;
+  padding: 0;
+  color: var(--color-bone);
+  background: var(--sp-accent, var(--color-ink));
+  border: 0;
+  border-radius: 50%;
+  box-shadow: 0.25em 0.25em 0 var(--color-kraft);
+}
+:where(.sp-bc__icon svg) { width: 2.1em; height: 2.1em; overflow: visible; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Switch */
+:where(.sp-bc__switch, .sp-bc__check) { display: inline-flex; align-items: center; gap: 1em; padding: 0.4em; background: none; border: 0; letter-spacing: 0.1em; text-transform: uppercase; }
+:where(.sp-bc__track) {
+  position: relative;
+  display: block;
+  width: 5.2em;
+  height: 2.6em;
+  background: var(--color-bone);
+  border: 1.5px solid var(--color-ink);
+  border-radius: 1.3em;
+  box-shadow: 0.2em 0.2em 0 var(--color-ink);
+}
+:where(.sp-bc__knob) { position: absolute; top: 0.3em; left: 0.3em; width: 1.8em; height: 1.8em; background: var(--sp-accent, var(--color-ink)); border-radius: 50%; }
+
+/* Checkbox */
+:where(.sp-bc__box) {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 2.6em;
+  height: 2.6em;
+  background: var(--color-bone);
+  border: 1.5px solid var(--color-ink);
+  border-radius: 0.3em;
+  box-shadow: 0.2em 0.2em 0 var(--color-ink);
+}
+:where(.sp-bc__box svg) { width: 1.8em; height: 1.8em; overflow: visible; fill: none; stroke: var(--sp-accent, var(--color-ink)); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Radio group */
+:where(.sp-bc__radios) { position: relative; display: grid; gap: 0.9em; }
+:where(.sp-bc__radio) { display: inline-flex; align-items: center; gap: 0.9em; padding: 0.2em; background: none; border: 0; letter-spacing: 0.1em; text-transform: uppercase; }
+:where(.sp-bc__dot) { position: relative; display: grid; place-items: center; width: 1.9em; height: 1.9em; background: var(--color-bone); border: 1.5px solid var(--color-ink); border-radius: 50%; }
+:where(.sp-bc__radio[aria-checked="true"] .sp-bc__label) { font-weight: 700; }
+
+/* Slider */
+:where(.sp-bc__rail) { position: relative; width: 74%; height: 3.4em; touch-action: none; cursor: grab; }
+:where(.sp-bc__rail:active) { cursor: grabbing; }
+:where(.sp-bc__rail::before) { content: ""; position: absolute; top: 50%; right: 0; left: 0; height: 0.5em; margin-top: -0.25em; background: rgb(17 17 17 / 0.14); border-radius: 0.25em; }
+:where(.sp-bc__fill) { position: absolute; top: 50%; left: 0; width: var(--v, 50%); height: 0.5em; margin-top: -0.25em; background: var(--sp-accent, var(--color-ink)); border-radius: 0.25em; }
+:where(.sp-bc__thumb) { position: absolute; top: 50%; left: var(--v, 50%); width: 1.8em; height: 1.8em; background: var(--color-bone); border: 1.5px solid var(--color-ink); border-radius: 50%; translate: -50% -50%; }

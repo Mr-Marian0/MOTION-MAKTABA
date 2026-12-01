@@ -1,0 +1,4 @@
+/* Tumble Check */
+@import url('_bc.css');
+.sp-tumble__list { display: grid; gap: 1.4em; }
+.sp-tumble__item[aria-checked="true"] .sp-bc__box { background: color-mix(in srgb, var(--sp-accent) 12%, var(--color-bone)); }

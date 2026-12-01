@@ -1,0 +1,8 @@
+/* Fill Check: the tank clips the water; the water is wider than the box so sloshing never shows its corners. */
+@import url('_bc.css');
+.sp-fill__list { display: grid; gap: 1.1em; }
+.sp-fill__tank { position: absolute; inset: 0; overflow: hidden; border-radius: 0.2em; }
+.sp-fill__water { position: absolute; top: 0; right: -30%; bottom: -30%; left: -30%; background: var(--sp-accent); }
+.sp-fill__wave { position: absolute; bottom: 100%; left: 0; width: 200%; height: 0.45em; margin-bottom: -1px; fill: var(--sp-accent); }
+.sp-fill__tick { position: relative; z-index: 1; }
+.sp-fill__tick path { stroke: var(--color-bone); stroke-dasharray: 1; }

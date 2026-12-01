@@ -1,0 +1,6 @@
+/* Lissajous Button: the orbit SVG is 10em around the 4.6em button. */
+@import url('_bc.css');
+.sp-liss__wrap { position: relative; display: grid; place-items: center; width: 10em; height: 10em; }
+.sp-liss__orbit { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.sp-liss__orbit polyline { fill: none; stroke: var(--sp-accent); stroke-width: 1; stroke-linecap: round; stroke-linejoin: round; opacity: 0.55; }
+.sp-liss__orbit circle { fill: var(--sp-accent); }

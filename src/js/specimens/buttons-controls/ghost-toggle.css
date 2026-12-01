@@ -1,0 +1,5 @@
+/* Ghost Toggle */
+@import url('_bc.css');
+.sp-ghost__echo { opacity: 0; visibility: hidden; }
+.sp-ghost__knob { z-index: 1; }
+.sp-ghost__sw[aria-checked="true"] .sp-bc__track { background: color-mix(in srgb, var(--sp-accent) 12%, var(--color-bone)); }

@@ -1,0 +1,6 @@
+/* Swarm FAB */
+@import url('_fab-base.css');
+.sp-swarm { --fab-x: 2.4em; --fab-y: 2.4em; }
+.sp-swarm__bee { position: absolute; top: -0.2em; left: -0.2em; width: 0.4em; height: 0.4em; background: var(--sp-accent); border-radius: 50%; pointer-events: none; }
+.sp-swarm__act { position: absolute; display: grid; place-items: center; width: 2.8em; height: 2.8em; margin: -1.4em 0 0 -1.4em; padding: 0; color: var(--color-bone); background: var(--sp-accent); border: 0; border-radius: 50%; cursor: pointer; visibility: hidden; }
+.sp-swarm__act span { font: italic 400 1.3em/1 var(--font-display); }

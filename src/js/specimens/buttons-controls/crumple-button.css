@@ -1,0 +1,8 @@
+/* Crumple Button: clip-path does the crumpling, so the creases are faked with a light gradient. */
+@import url('_bc.css');
+.sp-crumple__btn {
+  box-shadow: none;
+  background:
+    linear-gradient(115deg, transparent 40%, rgb(250 250 247 / 0.12) 50%, transparent 60%),
+    var(--sp-accent);
+}

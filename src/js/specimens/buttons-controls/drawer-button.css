@@ -1,0 +1,22 @@
+/* Drawer Button: the cabinet slot is behind the front; the inside peeks out above it as the front slides down. */
+@import url('_bc.css');
+.sp-drawer__cab { position: relative; display: grid; padding: 0.5em; background: var(--color-umber); border-radius: 0.5em; box-shadow: inset 0 0.4em 0.6em rgb(0 0 0 / 0.5); }
+.sp-drawer__inside { position: absolute; inset: 0.5em; display: grid; align-content: start; gap: 0.25em; padding: 0.35em 0.8em; background: var(--color-kraft-core); border-radius: 0.3em; overflow: hidden; }
+.sp-drawer__inside i { display: block; height: 0.18em; background: var(--color-paper-core); box-shadow: 0 1px 0 var(--color-kraft-deep); }
+.sp-drawer__inside em { font-size: 0.7em; font-style: normal; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-umber); }
+.sp-drawer__front {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 0.5em;
+  padding: 0.9em 2.8em 1em;
+  font-size: 1.05em;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-bone);
+  background: linear-gradient(var(--sp-accent), color-mix(in srgb, var(--sp-accent) 80%, var(--color-ink)));
+  border: 1.5px solid var(--color-ink);
+  border-radius: 0.35em;
+  box-shadow: 0 0.3em 0.5em rgb(17 17 17 / 0.3);
+}
+.sp-drawer__handle { width: 3em; height: 0.45em; background: var(--color-kraft-core); border: 1px solid var(--color-ink); border-radius: 0.3em; }

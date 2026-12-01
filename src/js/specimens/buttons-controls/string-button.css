@@ -1,0 +1,8 @@
+/* String Button: the string spans the button, pinned by two pegs. */
+@import url('_bc.css');
+.sp-string__btn { padding-bottom: 1.9em; }
+.sp-string__svg { position: absolute; right: 1.2em; bottom: 0.4em; left: 1.2em; width: calc(100% - 2.4em); height: 1.6em; overflow: visible; pointer-events: none; }
+.sp-string__svg polyline { fill: none; stroke: var(--color-kraft-core); stroke-width: 1.5; stroke-linejoin: round; }
+.sp-string__btn::before, .sp-string__btn::after { content: ""; position: absolute; bottom: 1.05em; width: 0.35em; height: 0.35em; background: var(--color-kraft); border-radius: 50%; }
+.sp-string__btn::before { left: 1.05em; }
+.sp-string__btn::after { right: 1.05em; }

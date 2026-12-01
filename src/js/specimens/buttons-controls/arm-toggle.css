@@ -1,0 +1,8 @@
+/* Arm Toggle: segments are bars anchored at their left end (placed and rotated by the IK solver). */
+@import url('_bc.css');
+.sp-arm .sp-bc__switch { margin-bottom: 3.4em; }
+.sp-arm .sp-bc__knob { z-index: 1; }
+.sp-arm__seg { position: absolute; top: 0; left: 0; z-index: 2; height: 0.5em; margin-top: -0.25em; background: var(--sp-accent); border: 1.5px solid var(--color-ink); border-radius: 0.25em; transform-origin: 0 50%; pointer-events: none; }
+.sp-arm__seg--b { background: var(--color-kraft-core); }
+.sp-arm__seg--b::after { content: ""; position: absolute; top: 50%; right: -0.35em; width: 0.7em; height: 0.7em; margin-top: -0.35em; background: var(--color-ink); border-radius: 50%; }
+.sp-arm__base { position: absolute; z-index: 3; width: 1.4em; height: 0.8em; margin: -0.2em 0 0 -0.7em; background: var(--color-ink); border-radius: 0.7em 0.7em 0.1em 0.1em; pointer-events: none; }

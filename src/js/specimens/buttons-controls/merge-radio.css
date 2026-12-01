@@ -1,0 +1,9 @@
+/* Merge Radio: four quarter-circles, each anchored at the dot center and pushed into its own corner. */
+@import url('_bc.css');
+.sp-merge__wrap { position: relative; }
+.sp-merge__q { position: absolute; top: 0; left: 0; width: 0.5em; height: 0.5em; pointer-events: none; }
+.sp-merge__q::before { content: ""; position: absolute; width: 100%; height: 100%; background: var(--sp-accent); }
+.sp-merge__q--0::before { right: 50%; bottom: 50%; border-radius: 100% 0 0 0; }
+.sp-merge__q--1::before { left: 50%; bottom: 50%; border-radius: 0 100% 0 0; }
+.sp-merge__q--2::before { left: 50%; top: 50%; border-radius: 0 0 100% 0; }
+.sp-merge__q--3::before { right: 50%; top: 50%; border-radius: 0 0 0 100%; }

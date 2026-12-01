@@ -1,0 +1,6 @@
+/* Inchworm Slider: the thumb is an invisible focus target at the value; the worm is drawn in the SVG. */
+@import url('_bc.css');
+.sp-inch .sp-bc__thumb { width: 1em; height: 2.4em; background: none; border: 0; border-radius: 0.3em; }
+.sp-inch__worm { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.sp-inch__worm path { fill: none; stroke: var(--sp-accent); stroke-width: 0.9em; stroke-linecap: round; }
+.sp-inch__worm circle { fill: var(--color-bone); }

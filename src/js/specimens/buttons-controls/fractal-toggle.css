@@ -1,0 +1,7 @@
+/* Fractal Toggle: the tree stands on the switch; its trunk starts at the bottom middle of the SVG. */
+@import url('_bc.css');
+.sp-frac { gap: 0; }
+.sp-frac__tree { width: 11em; height: 11em; margin-bottom: -0.4em; overflow: visible; }
+.sp-frac__tree path { fill: none; stroke: var(--sp-accent); stroke-linecap: round; stroke-dasharray: 1; }
+.sp-frac__leaves circle { fill: var(--color-kraft); }
+.sp-frac__sw[aria-checked="true"] .sp-bc__track { background: color-mix(in srgb, var(--sp-accent) 15%, var(--color-bone)); }

@@ -1,0 +1,14 @@
+/* Holo Toggle: a muted foil built from the palette's stamp colors; --hx slides it. */
+@import url('_bc.css');
+.sp-holo .sp-bc__track { overflow: hidden; }
+.sp-holo__foil {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(115deg, rgb(250 250 247 / 0.5), transparent 40%, rgb(250 250 247 / 0.45) 60%, transparent),
+    linear-gradient(100deg, #b3412e, #d9c09a, #4f6b4a, #2f4a6b, #b3412e, #d9c09a, #4f6b4a) var(--hx, 0%) 50% / 300% 100%;
+  opacity: 0;
+  visibility: hidden;
+}
+.sp-holo__knob { z-index: 1; overflow: hidden; background: var(--sp-accent); border: 1.5px solid var(--color-bone); }
+.sp-holo__shine { position: absolute; inset: -20%; background: linear-gradient(100deg, transparent 35%, rgb(250 250 247 / 0.85) 50%, transparent 65%); transform: translateX(-150%); }
