@@ -1,0 +1,12 @@
+/* Merge Sidebar: the chips are the sidebar; with no gaps and square corners they read as one panel. */
+@import url('_panel.css');
+.sp-mrg .sp-pn__page { left: 4em; }
+.sp-mrg__dot { position: absolute; top: 1.2em; left: 1.2em; z-index: 3; display: grid; gap: 0.2em; place-content: center; width: 2.6em; height: 2.6em; padding: 0; background: var(--sp-accent); border: 0; border-radius: 50%; cursor: pointer; }
+.sp-mrg__dot i { width: 1em; height: 2px; background: var(--color-bone); transition: rotate 0.3s, translate 0.3s, opacity 0.2s; }
+.sp-mrg__dot[aria-expanded="true"] i:nth-child(1) { translate: 0 calc(0.2em + 2px); rotate: 45deg; }
+.sp-mrg__dot[aria-expanded="true"] i:nth-child(2) { opacity: 0; }
+.sp-mrg__dot[aria-expanded="true"] i:nth-child(3) { translate: 0 calc(-0.2em - 2px); rotate: -45deg; }
+.sp-mrg__side { position: absolute; top: 4.4em; left: 1.2em; z-index: 2; display: grid; width: 11em; }
+.sp-mrg__chip { padding: 0.7em 1em; letter-spacing: 0.06em; color: var(--color-bone); background: var(--sp-accent); border-radius: 1.4em; }
+.sp-mrg__side.is-merged { background: var(--sp-accent); border-radius: 0.4em; box-shadow: 0.3em 0.3em 0 var(--color-ink); }
+.sp-mrg__chip:hover { background: color-mix(in srgb, var(--sp-accent) 80%, var(--color-ink)); }

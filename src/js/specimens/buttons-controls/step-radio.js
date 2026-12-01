@@ -65,7 +65,9 @@ export default {
         if (Math.abs(to - ys[back]) < 0.5) break;
         ys[back] = to;
         const f = feet[back];
-        tl.call(print, [f]).to(f, { y: to, keyframes: { scale: [1, 1.3, 1] }, duration: t, ease: 'power2.inOut' });
+        tl.call(print, [f])
+          .to(f, { y: to, duration: t, ease: 'power2.inOut' })
+          .to(f, { keyframes: { scale: [1, 1.3, 1] }, duration: t }, '<');
       }
       tl.to(feet, { rotation: 0, duration: t, ease: 'power2.out' });
     });

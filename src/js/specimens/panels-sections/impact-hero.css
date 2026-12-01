@@ -1,0 +1,9 @@
+/* Impact Hero: letters squash from their base; dust spreads along the floor under each one. */
+@import url('_panel.css');
+.sp-imp { background: var(--color-paper-core); }
+.sp-imp__shake { position: absolute; inset: 0; }
+.sp-imp__title { display: flex; padding: 0; font: 700 4.4em/1 var(--font-display); letter-spacing: -0.02em; color: var(--color-ink); background: none; border: 0; cursor: pointer; }
+.sp-imp__ch { position: relative; display: inline-block; transform-origin: 50% 100%; }
+.sp-imp__sp { width: 0.3em; }
+.sp-imp__dust { position: absolute; bottom: -0.1em; left: 10%; width: 80%; height: 0.15em; background: radial-gradient(closest-side, var(--sp-accent), transparent); opacity: 0; pointer-events: none; }
+.sp-imp__floor { width: 70%; height: 0.25em; margin-top: -0.6em; background: var(--color-ink); border-radius: 0.1em; }

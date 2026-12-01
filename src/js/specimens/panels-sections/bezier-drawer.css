@@ -1,0 +1,10 @@
+/* Bezier Drawer: the drawer's resting place is the bottom-right corner; JS offsets it along the curve. */
+@import url('_panel.css');
+.sp-bez__btn { position: absolute; top: 1em; left: 1.4em; z-index: 4; }
+.sp-bez .sp-pn__page { top: 2.6em; }
+.sp-bez__drawer { position: absolute; right: 1.4em; bottom: 1.4em; z-index: 3; display: grid; gap: 0.35em; width: 13em; padding: 1.1em 1.2em; background: var(--color-bone); border: 1.5px solid var(--color-ink); border-top: 0.5em solid var(--sp-accent); border-radius: 0.5em; box-shadow: 0.3em 0.3em 0 var(--color-ink); visibility: hidden; }
+.sp-bez__title { font: 400 1.7em/1 var(--font-display); }
+.sp-bez__line { font-size: 0.8em; padding-bottom: 0.3em; border-bottom: 1px dashed rgb(17 17 17 / 0.25); }
+.sp-bez__drawer .sp-pn__btn { justify-self: start; margin-top: 0.3em; }
+.sp-bez__trail { position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.sp-bez__trail path { fill: none; stroke: var(--sp-accent); stroke-width: 2; stroke-linecap: round; }

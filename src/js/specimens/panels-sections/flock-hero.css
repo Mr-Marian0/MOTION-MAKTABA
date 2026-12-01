@@ -1,0 +1,8 @@
+/* Flock Hero: each bird is a small paper chevron pointing along +x (rotated to its heading by JS). */
+@import url('_panel.css');
+.sp-flock { background: linear-gradient(var(--color-paper-core), var(--color-paper-dark)); }
+.sp-flock__sky { position: absolute; inset: 0; }
+.sp-flock__bird { position: absolute; top: -0.4em; left: -0.6em; width: 1.2em; height: 0.8em; background: var(--sp-accent); clip-path: polygon(100% 50%, 0 0, 30% 50%, 0 100%); }
+.sp-flock__copy { pointer-events: none; }
+.sp-flock__title { font: 400 3em/1 var(--font-display); letter-spacing: -0.03em; }
+.sp-flock__copy .sp-pn__btn { pointer-events: auto; }

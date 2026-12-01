@@ -1,0 +1,9 @@
+/* Jump Footer: the mascot is placed by x/y from the footer's top-left; it stands on a heading's baseline. */
+@import url('_panel.css');
+.sp-jmp__foot { position: absolute; right: 0; bottom: 0; left: 0; z-index: 2; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1em; padding: 3em 1.6em 1.4em; color: var(--color-bone); background: var(--color-ink); }
+.sp-jmp__col { display: grid; align-content: start; gap: 0.4em; font-size: 0.85em; }
+.sp-jmp__h { justify-self: start; margin-bottom: 0.3em; letter-spacing: 0.14em; text-transform: uppercase; color: var(--sp-accent); }
+.sp-jmp__col a { opacity: 0.8; }
+.sp-jmp__col a:hover, .sp-jmp__col a:focus-visible { opacity: 1; }
+.sp-jmp__pal { position: absolute; top: 0; left: 0; width: 1.6em; height: 1.6em; background: var(--sp-accent); border: 1.5px solid var(--color-bone); border-radius: 50% 50% 45% 45%; pointer-events: none; }
+.sp-jmp__pal i { position: absolute; top: 0.45em; left: 0.4em; width: 0.7em; height: 0.25em; background: radial-gradient(circle, var(--color-ink) 0 0.1em, transparent 0.11em) 0 0 / 0.35em 100%; }

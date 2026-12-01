@@ -1,0 +1,9 @@
+/* Prism Sidebar: every ray pivots at the sidebar's left edge (where the prism's light exits) and lies along its item. */
+@import url('_panel.css');
+.sp-prism__side { position: absolute; top: 0; bottom: 0; left: 0; z-index: 2; width: 13em; padding: 5em 0 1em; background: var(--sp-accent); color: var(--color-bone); }
+.sp-prism__glass { position: absolute; top: 1.3em; left: 1em; width: 2.6em; height: 2.3em; background: linear-gradient(135deg, rgb(255 255 255 / 0.55), rgb(255 255 255 / 0.15)); border: 1.5px solid var(--color-bone); clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+.sp-prism__nav { display: grid; gap: 0.4em; }
+.sp-prism__item { position: relative; display: block; padding: 0.55em 1.2em; font: 400 1.15em/1 var(--font-display); }
+.sp-prism__ray { position: absolute; inset: 0; background: linear-gradient(90deg, var(--c), color-mix(in srgb, var(--c) 40%, transparent)); transform-origin: 0 50%; }
+.sp-prism__item span { position: relative; }
+.sp-prism__beam { position: absolute; top: 2.6em; left: 0; z-index: 3; width: 2.4em; height: 0.2em; background: var(--color-bone); box-shadow: 0 0 0.5em var(--color-bone); transform-origin: 0 50%; pointer-events: none; }

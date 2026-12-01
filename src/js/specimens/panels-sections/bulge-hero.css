@@ -1,0 +1,7 @@
+/* Bulge Hero: the copy sits on a cream card over the dot grid. */
+@import url('_panel.css');
+.sp-bulge { background: var(--color-paper-core); }
+.sp-bulge__grid { position: absolute; inset: 0; }
+.sp-bulge__grid i { position: absolute; width: 0.35em; height: 0.35em; margin: -0.175em; background: var(--sp-accent); border-radius: 50%; opacity: 0.55; pointer-events: none; }
+.sp-bulge__copy { inset: auto; top: 50%; left: 50%; padding: 1.4em 2em; background: var(--color-bone); border: 1.5px solid var(--color-ink); border-radius: 0.5em; translate: -50% -50%; pointer-events: none; }
+.sp-bulge__title { font: 400 2.8em/1 var(--font-display); letter-spacing: -0.03em; }

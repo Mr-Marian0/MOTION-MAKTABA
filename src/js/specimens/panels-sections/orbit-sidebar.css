@@ -1,0 +1,9 @@
+/* Orbit Sidebar: links are centered on their x/y point (placed in em by JS from the sidebar's top-left). */
+@import url('_panel.css');
+.sp-orb .sp-pn__page { left: 13.6em; }
+.sp-orb__side { position: absolute; top: 0; bottom: 0; left: 0; z-index: 2; width: 5.2em; color: var(--color-bone); background: var(--sp-accent); }
+.sp-orb__me { position: absolute; top: 1.6em; left: 1.6em; z-index: 1; width: 2em; height: 2em; padding: 0; font: 700 0.9em/1 var(--font-mono); color: var(--sp-accent); background: var(--color-bone); border: 0; border-radius: 50%; cursor: pointer; }
+.sp-orb__link { position: absolute; top: -0.8em; left: -0.8em; display: flex; align-items: center; gap: 0.7em; white-space: nowrap; }
+.sp-orb__link b { display: grid; place-items: center; width: 1.6em; height: 1.6em; font: 700 0.8em/1 var(--font-mono); color: var(--color-ink); background: var(--color-kraft-core); border-radius: 50%; }
+.sp-orb__link span { letter-spacing: 0.06em; }
+.sp-orb__link:hover b, .sp-orb__link:focus-visible b { background: var(--color-bone); }

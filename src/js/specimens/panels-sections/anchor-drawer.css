@@ -1,0 +1,8 @@
+/* Anchor Drawer: rope + drawer swing together from the rope's top (the page edge). */
+@import url('_panel.css');
+.sp-anc__rig { position: absolute; top: 0; right: 4em; z-index: 2; display: grid; justify-items: center; width: 15em; transform-origin: 50% 0; }
+.sp-anc__rope { width: 3px; height: 4.5em; background: repeating-linear-gradient(170deg, var(--color-kraft) 0 0.25em, var(--color-kraft-deep) 0.25em 0.4em); }
+.sp-anc__drawer { position: relative; display: grid; gap: 0.35em; width: 100%; padding: 1.4em 1.3em 1.2em; color: var(--color-bone); background: var(--sp-accent); border: 1.5px solid var(--color-ink); border-radius: 0.5em; box-shadow: 0.25em 0.35em 0 rgb(17 17 17 / 0.3); }
+.sp-anc__ring { position: absolute; top: -0.6em; left: 50%; width: 1.1em; height: 1.1em; margin-left: -0.55em; border: 0.2em solid var(--color-kraft); border-radius: 50%; }
+.sp-anc__title { font: 400 1.6em/1 var(--font-display); }
+.sp-anc__text { font-size: 0.85em; opacity: 0.85; }

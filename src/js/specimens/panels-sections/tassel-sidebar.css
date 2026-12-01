@@ -1,0 +1,6 @@
+/* Tassel Sidebar: each tassel hangs from its section's right end and pivots at its top. */
+@import url('_panel.css');
+.sp-tas__side { position: absolute; top: 0; bottom: 0; left: 0; z-index: 2; width: 13em; padding: 1.6em 0 1em 1em; background: var(--color-paper-dark); border-right: 1.5px solid var(--color-ink); }
+.sp-tas__side nav { display: grid; gap: 0.5em; }
+.sp-tas__link { position: relative; display: block; padding: 0.55em 0.8em; font: 400 1.15em/1 var(--font-display); background: var(--color-bone); border: 1px solid var(--color-ink); border-right: 0; border-radius: 0.3em 0 0 0.3em; }
+.sp-tas__tassel { position: absolute; top: 40%; right: 1em; width: 0.4em; height: 2.6em; background: linear-gradient(var(--sp-accent) 70%, transparent 70%), repeating-linear-gradient(90deg, var(--sp-accent) 0 1px, transparent 1px 2px); border-radius: 0.1em; transform-origin: 50% 0; pointer-events: none; }

@@ -1,0 +1,10 @@
+/* Pendulum Footer: the sign pivots at the beam's center, 3em above its top edge (where the chains meet the beam). */
+@import url('_panel.css');
+.sp-pfoot__beam { position: absolute; right: 8%; bottom: 10.6em; left: 8%; height: 0.4em; background: var(--color-umber); border-radius: 0.2em; }
+.sp-pfoot__sign { position: absolute; right: 12%; bottom: 1.2em; left: 12%; z-index: 2; display: grid; justify-items: center; gap: 0.4em; padding: 1.2em 1em 1em; color: var(--color-bone); background: var(--sp-accent); border: 0.25em solid var(--color-kraft); border-radius: 0.4em; transform-origin: 50% -3em; }
+.sp-pfoot__chain { position: absolute; bottom: 100%; width: 0.3em; height: 3.25em; background: repeating-linear-gradient(transparent 0 0.15em, var(--color-ink) 0.15em 0.45em); }
+.sp-pfoot__chain--l { left: 18%; }
+.sp-pfoot__chain--r { right: 18%; }
+.sp-pfoot__name { font: italic 400 2em/1 var(--font-display); }
+.sp-pfoot__info { font-size: 0.8em; letter-spacing: 0.1em; opacity: 0.85; }
+.sp-pfoot__ring { padding: 0.3em 0.7em; }

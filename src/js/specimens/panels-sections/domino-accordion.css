@@ -1,0 +1,9 @@
+/* Domino Accordion: headers are thick tiles that hinge on their bottom edge. */
+@import url('_panel.css');
+.sp-dom { display: grid; place-items: center; background: var(--color-paper-dark); }
+.sp-dom__wrap { display: grid; gap: 1em; width: min(24em, 84%); }
+.sp-dom__list { display: grid; gap: 0.5em; perspective: 30em; }
+.sp-dom__q { position: relative; z-index: 1; width: 100%; padding: 0.85em 1em; font: 400 1.25em/1 var(--font-display); text-align: left; color: var(--color-bone); background: var(--sp-accent); border: 0; border-radius: 0.3em; box-shadow: 0 0.3em 0 color-mix(in srgb, var(--sp-accent) 60%, var(--color-ink)); transform-origin: 50% 100%; cursor: pointer; }
+.sp-dom__a { overflow: hidden; }
+.sp-dom__a p { margin: 0; padding: 0.7em 1em 0.4em; font-size: 0.85em; line-height: 1.5; }
+.sp-dom__all { justify-self: end; }

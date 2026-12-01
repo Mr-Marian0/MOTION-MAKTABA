@@ -1,0 +1,8 @@
+/* Smoke Drawer: puffs start at the drawer's center and drift outward/upward over it. */
+@import url('_panel.css');
+.sp-smoke__spot { position: absolute; right: 1.6em; bottom: 1.6em; z-index: 2; display: grid; place-items: center; }
+.sp-smoke__drawer { display: grid; gap: 0.35em; width: 14em; padding: 1.2em 1.3em; color: var(--color-bone); background: var(--sp-accent); border: 1.5px solid var(--color-ink); border-radius: 0.5em; box-shadow: 0.3em 0.3em 0 var(--color-ink); }
+.sp-smoke__title { font: 400 1.7em/1 var(--font-display); }
+.sp-smoke__text { font-size: 0.85em; opacity: 0.85; }
+.sp-smoke__cloud { position: absolute; top: 50%; left: 50%; pointer-events: none; }
+.sp-smoke__cloud i { position: absolute; width: 2.4em; height: 2em; margin: -1em 0 0 -1.2em; background: radial-gradient(circle at 40% 40%, var(--color-bone), color-mix(in srgb, var(--color-kraft-core) 70%, var(--color-bone)) 60%, transparent 72%); border-radius: 50%; opacity: 0; visibility: hidden; }

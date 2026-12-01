@@ -1,0 +1,11 @@
+/* Breathe Panel */
+@import url('_panel.css');
+.sp-brth { display: grid; place-items: center; background: color-mix(in srgb, var(--sp-accent) 18%, var(--color-paper-core)); }
+.sp-brth__card { display: grid; gap: 0.6em; width: min(22em, 80%); padding: 1.4em 1.6em; border-radius: 1em; box-shadow: 0.3em 0.3em 0 #111111; }
+.sp-brth__cue { color: var(--sp-accent); opacity: 1; }
+.sp-brth__h { font: 400 1.9em/1 var(--font-display); }
+.sp-brth__more { overflow: hidden; }
+.sp-brth__guide { display: grid; place-items: center; gap: 0.8em; padding: 1.6em 0 0.6em; }
+.sp-brth__guide span { font-size: 0.8em; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.6; }
+.sp-brth__ring { width: 4em; height: 4em; background: radial-gradient(circle, color-mix(in srgb, var(--sp-accent) 35%, transparent), transparent 70%); border: 2px solid var(--sp-accent); border-radius: 50%; }
+.sp-brth__btn { justify-self: start; }

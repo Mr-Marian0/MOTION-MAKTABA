@@ -1,0 +1,8 @@
+/* Wave Footer: the water strip sits on top of the footer and is filled with the footer's color. */
+@import url('_panel.css');
+.sp-wave__foot { position: absolute; right: 0; bottom: 0; left: 0; z-index: 2; padding: 1em 1.8em 1.4em; color: var(--color-bone); background: var(--sp-accent); }
+.sp-wave__svg { position: absolute; bottom: calc(100% - 1px); left: 0; width: 100%; height: 3em; overflow: visible; }
+.sp-wave__svg path { fill: var(--sp-accent); }
+.sp-wave__cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1em; }
+.sp-wave__cols nav { display: grid; gap: 0.35em; font-size: 0.85em; }
+.sp-wave__cols b { letter-spacing: 0.14em; text-transform: uppercase; }

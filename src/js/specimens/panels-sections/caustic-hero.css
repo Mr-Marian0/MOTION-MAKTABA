@@ -1,0 +1,9 @@
+/* Caustic Hero: tiles in the water color, two moving light nets screened over them, a soft glow at the cursor. */
+@import url('_panel.css');
+.sp-caus { background: var(--sp-accent); }
+.sp-caus__tiles { position: absolute; inset: 0; background: linear-gradient(rgb(255 255 255 / 0.12) 1px, transparent 1px) 0 0 / 2.4em 2.4em, linear-gradient(90deg, rgb(255 255 255 / 0.12) 1px, transparent 1px) 0 0 / 2.4em 2.4em, radial-gradient(circle at 50% 30%, color-mix(in srgb, var(--sp-accent) 70%, var(--color-bone)), var(--sp-accent)); }
+.sp-caus__net { position: absolute; inset: 0; background-size: 300px 300px; mix-blend-mode: soft-light; opacity: 0.9; }
+.sp-caus__net + .sp-caus__net { mix-blend-mode: overlay; }
+.sp-caus__glow { position: absolute; top: -6em; left: -6em; width: 12em; height: 12em; background: radial-gradient(closest-side, rgb(255 255 255 / 0.55), transparent); mix-blend-mode: overlay; opacity: 0; visibility: hidden; pointer-events: none; }
+.sp-caus__copy { color: var(--color-bone); }
+.sp-caus__title { font: italic 400 4em/1 var(--font-display); letter-spacing: -0.03em; }

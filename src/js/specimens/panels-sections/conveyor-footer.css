@@ -1,0 +1,15 @@
+/* Conveyor Footer: the belt treads are a repeating gradient shifted by --tread; the row holds the logos twice for a seamless loop. */
+@import url('_panel.css');
+.sp-conv__foot { position: absolute; right: 0; bottom: 0; left: 0; z-index: 2; padding: 1em 1.4em 1.2em; color: var(--color-bone); background: var(--sp-accent); }
+.sp-conv__top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.8em; }
+.sp-conv__belt { position: relative; display: flex; align-items: center; height: 3.2em; }
+.sp-conv__track {
+  flex: 1;
+  height: 100%;
+  overflow: hidden;
+  background: repeating-linear-gradient(90deg, rgb(0 0 0 / 0.35) 0 0.15em, transparent 0.15em 1.2em) var(--tread, 0) 0 / auto, var(--color-umber);
+  border-block: 0.3em solid var(--color-ink);
+}
+.sp-conv__row { display: flex; align-items: center; gap: 1em; height: 100%; width: max-content; padding-right: 1em; }
+.sp-conv__logo { padding: 0.45em 0.9em; font: italic 400 1.1em/1 var(--font-display); color: var(--color-ink); background: var(--color-paper-core); border: 1.5px solid var(--color-ink); border-radius: 0.2em; white-space: nowrap; }
+.sp-conv__roller { z-index: 1; flex: none; width: 3.2em; height: 3.2em; margin: 0 -1.6em; background: conic-gradient(var(--color-kraft) 0 25%, var(--color-kraft-core) 0 50%, var(--color-kraft) 0 75%, var(--color-kraft-core) 0); border: 0.3em solid var(--color-ink); border-radius: 50%; }

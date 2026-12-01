@@ -1,0 +1,12 @@
+/* Cam Accordion: the cam is an off-center egg turning around its pivot; the rod rests on top of it. */
+@import url('_panel.css');
+.sp-cam { display: grid; place-items: center; background: var(--color-paper-dark); }
+.sp-cam__list { display: grid; gap: 0.6em; width: min(26em, 86%); }
+.sp-cam__item { background: var(--color-bone); border: 1.5px solid var(--color-ink); border-radius: 0.5em; }
+.sp-cam__q { display: flex; align-items: center; gap: 1em; width: 100%; padding: 0.6em 1em; font: 400 1.2em/1 var(--font-display); text-align: left; background: none; border: 0; cursor: pointer; }
+.sp-cam__mech { position: relative; flex: none; width: 1.6em; height: 2em; }
+.sp-cam__cam { position: absolute; bottom: 0; left: 0.25em; width: 1.1em; height: 1.4em; background: var(--sp-accent); border: 1.5px solid var(--color-ink); border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%; transform-origin: 50% 70%; }
+.sp-cam__cam::after { content: ""; position: absolute; top: 70%; left: 50%; width: 0.25em; height: 0.25em; margin: -0.125em; background: var(--color-ink); border-radius: 50%; }
+.sp-cam__rod { position: absolute; bottom: 1.05em; left: 0.7em; width: 0.2em; height: 1.1em; background: var(--color-ink); border-radius: 0.1em; }
+.sp-cam__a { overflow: hidden; }
+.sp-cam__a p { margin: 0; padding: 0 1.2em 0.9em 3.6em; font-size: 0.85em; line-height: 1.5; }

@@ -1,0 +1,11 @@
+/* Flag Hero: the cloth is N vertical strips; each shows its slice of the same face (offset by --i), so together they read as one flag. */
+@import url('_panel.css');
+.sp-flag { display: grid; place-content: center; justify-items: center; gap: 1.6em; background: linear-gradient(var(--color-paper-core), var(--color-paper-dark)); }
+.sp-flag__rig { position: relative; display: flex; align-items: flex-start; }
+.sp-flag__pole { width: 0.5em; height: 16em; margin-right: -0.1em; background: linear-gradient(90deg, var(--color-kraft-deep), var(--color-kraft-core), var(--color-kraft-deep)); border-radius: 0.25em; }
+.sp-flag__cloth { --w: 26em; display: flex; width: var(--w); height: 9em; margin-top: 0.6em; }
+.sp-flag__strip { position: relative; flex: 1; overflow: hidden; }
+.sp-flag__face { position: absolute; top: 0; left: calc(var(--i) * var(--w) / -24); display: grid; place-content: center; justify-items: center; gap: 0.4em; width: var(--w); height: 100%; color: var(--color-bone); background: var(--sp-accent); }
+.sp-flag__face b { font: italic 400 3em/1 var(--font-display); white-space: nowrap; }
+.sp-flag__face em { font-size: 0.85em; font-style: normal; letter-spacing: 0.12em; text-transform: uppercase; }
+.sp-flag__cta { position: relative; z-index: 1; }

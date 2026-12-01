@@ -1,0 +1,10 @@
+/* Jelly Panel */
+@import url('_panel.css');
+.sp-jel { display: grid; place-items: center; background: var(--color-paper-dark); }
+.sp-jel__card { display: grid; gap: 0.8em; width: min(22em, 80%); padding: 1.2em 1.4em; border-top: 0.5em solid var(--sp-accent); border-radius: 0.6em; box-shadow: 0.3em 0.3em 0 var(--color-ink); }
+.sp-jel__head { display: flex; justify-content: space-between; align-items: baseline; }
+.sp-jel__head b { font: 400 1.6em/1 var(--font-display); }
+.sp-jel__more { overflow: hidden; }
+.sp-jel__rows { display: grid; margin: 0; padding: 0; list-style: none; }
+.sp-jel__row { display: flex; justify-content: space-between; padding: 0.55em 0; font-size: 0.9em; border-bottom: 1px dashed rgb(17 17 17 / 0.2); }
+.sp-jel__btn { justify-self: start; }

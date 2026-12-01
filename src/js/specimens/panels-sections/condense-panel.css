@@ -1,0 +1,11 @@
+/* Condense Panel: the mist hovers just above the button while the panel is closed. */
+@import url('_panel.css');
+.sp-cnd { display: grid; place-items: center; background: var(--color-paper-dark); }
+.sp-cnd__panel { position: relative; display: grid; gap: 0.6em; width: min(26em, 86%); padding: 1.3em 1.5em; border-radius: 0.6em; box-shadow: 0.3em 0.3em 0 var(--color-ink); }
+.sp-cnd__h { font: 400 1.8em/1 var(--font-display); }
+.sp-cnd__p { margin: 0; font-size: 0.9em; line-height: 1.55; color: var(--sp-accent); }
+.sp-cnd__more { overflow: hidden; }
+.sp-cnd__w { display: inline-block; }
+.sp-cnd__mist { position: absolute; right: 1.5em; bottom: 3.6em; left: 1.5em; height: 1.4em; pointer-events: none; }
+.sp-cnd__mist i { position: absolute; bottom: 0; width: 0.5em; height: 0.5em; background: var(--sp-accent); border-radius: 50%; filter: blur(2px); opacity: 0; }
+.sp-cnd__btn { justify-self: start; margin-top: 0.4em; }

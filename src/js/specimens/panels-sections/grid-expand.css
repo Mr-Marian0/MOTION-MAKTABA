@@ -1,0 +1,10 @@
+/* Grid Expand: stacked = all tiles in one spot; open = a grid. Each tile's hue comes from --h. */
+@import url('_panel.css');
+.sp-gx { display: grid; place-items: center; background: var(--color-paper-dark); }
+.sp-gx__panel { width: min(30em, 88%); padding: 1.1em 1.2em 1.3em; border-radius: 0.6em; box-shadow: 0.3em 0.3em 0 var(--color-ink); }
+.sp-gx__head { display: flex; align-items: center; justify-content: space-between; gap: 1em; margin-bottom: 1em; }
+.sp-gx__head b { font: 400 1.5em/1 var(--font-display); }
+.sp-gx__tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(5em, 1fr)); gap: 0.5em; }
+.sp-gx__tile { aspect-ratio: 4 / 3; background: linear-gradient(160deg, hsl(var(--h) 35% 70%), var(--sp-accent)); border: 1.5px solid var(--color-ink); border-radius: 0.3em; }
+.sp-gx__tiles.is-stack { position: relative; height: 5.4em; }
+.sp-gx__tiles.is-stack .sp-gx__tile { position: absolute; top: 0.4em; left: 0.6em; width: 6em; }

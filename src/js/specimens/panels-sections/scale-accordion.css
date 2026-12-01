@@ -1,0 +1,11 @@
+/* Scale Accordion */
+@import url('_panel.css');
+.sp-sacc { display: grid; place-items: center; background: var(--color-paper-dark); }
+.sp-sacc__list { display: grid; gap: 0.6em; width: min(26em, 86%); }
+.sp-sacc__item { overflow: hidden; background: var(--color-bone); border: 1.5px solid var(--color-ink); border-radius: 0.5em; transition: background-color 0.4s, color 0.4s; }
+.sp-sacc__item.is-open { color: var(--color-bone); background: var(--sp-accent); }
+.sp-sacc__q { display: flex; justify-content: space-between; width: 100%; padding: 0.8em 1em; font: 400 1.25em/1 var(--font-display); color: inherit; background: none; border: 0; cursor: pointer; }
+.sp-sacc__q i { font-style: normal; transition: rotate 0.3s; }
+.sp-sacc__q[aria-expanded="true"] i { rotate: 45deg; }
+.sp-sacc__a { overflow: hidden; }
+.sp-sacc__a p { margin: 0; padding: 0 1.2em 1em; font-size: 0.85em; line-height: 1.5; }

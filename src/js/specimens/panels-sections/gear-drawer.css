@@ -1,0 +1,11 @@
+/* Gear Drawer: the big gear sits on the drawer's rack line (top of the drawer); teeth are bars rotated around the gear's center. */
+@import url('_panel.css');
+.sp-gear__btn { position: absolute; bottom: 1em; left: 1.6em; z-index: 4; }
+.sp-gear__drawer { position: absolute; top: 5.6em; right: 0; bottom: 0; z-index: 2; display: grid; align-content: start; gap: 0.4em; width: 15em; padding: 1.6em 1.4em; color: var(--color-bone); background: var(--sp-accent); border-left: 1.5px solid var(--color-ink); }
+.sp-gear__rack { position: absolute; top: -0.6em; right: 0; left: 0; height: 0.6em; background: repeating-linear-gradient(90deg, var(--color-kraft) 0 0.45em, transparent 0.45em 0.9em); border-bottom: 0.15em solid var(--color-kraft); }
+.sp-gear__title { font: 400 1.6em/1 var(--font-display); }
+.sp-gear__list { display: grid; gap: 0.3em; margin: 0.4em 0 0; padding-left: 1.1em; font-size: 0.85em; }
+.sp-gear__g { position: absolute; z-index: 3; display: block; background: radial-gradient(circle, var(--color-paper-core) 0 18%, var(--color-kraft-deep) 19% 26%, var(--color-kraft) 27%); border: 2px solid var(--color-ink); border-radius: 50%; }
+.sp-gear__g b { position: absolute; top: -0.45em; left: 50%; width: 0.45em; height: calc(50% + 0.45em); margin-left: -0.225em; background: linear-gradient(var(--color-kraft) 0.5em, transparent 0.5em); border-radius: 0.1em 0.1em 0 0; transform-origin: 50% 100%; }
+.sp-gear__big { top: 0.6em; right: 4.5em; width: 4.4em; height: 4.4em; }
+.sp-gear__small { top: 0.2em; right: 9.4em; width: 2.2em; height: 2.2em; }

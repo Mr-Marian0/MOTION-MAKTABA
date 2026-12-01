@@ -1,0 +1,13 @@
+/* Toss Footer: the envelope is placed in footer pixels by JS (its center at x/y). */
+@import url('_panel.css');
+.sp-toss__foot { position: absolute; right: 0; bottom: 0; left: 0; z-index: 2; display: flex; align-items: flex-end; justify-content: space-between; height: 9em; padding: 1.2em 1.8em; color: var(--color-bone); background: var(--color-ink); }
+.sp-toss__form { display: grid; gap: 0.5em; justify-items: start; }
+.sp-toss__field { min-width: 13em; padding: 0.55em 0.8em; font-size: 0.85em; color: var(--color-ink); background: var(--color-bone); border-radius: 0.3em; opacity: 0.85; }
+.sp-toss__send { color: var(--color-ink); background: var(--color-kraft-core); border-color: var(--color-kraft-core); }
+.sp-toss__box { position: relative; width: 4.2em; height: 3.4em; background: var(--sp-accent); border-radius: 2em 2em 0.2em 0.2em; box-shadow: inset 0 -0.5em 0 rgb(0 0 0 / 0.2); }
+.sp-toss__box::after { content: ""; position: absolute; top: 100%; left: 50%; width: 0.4em; height: 1.2em; margin-left: -0.2em; background: var(--color-kraft-deep); }
+.sp-toss__slot { position: absolute; top: 1.2em; left: 0.8em; width: 2.6em; height: 0.35em; background: var(--color-ink); border-radius: 0.2em; }
+.sp-toss__flag { position: absolute; top: 0.6em; right: -0.3em; width: 0.25em; height: 1.8em; background: var(--color-kraft-core); transform-origin: 50% 100%; }
+.sp-toss__flag::after { content: ""; position: absolute; top: 0; left: 0.25em; width: 0.8em; height: 0.55em; background: var(--color-kraft-core); }
+.sp-toss__env { position: absolute; top: -0.7em; left: -1em; width: 2em; height: 1.4em; background: linear-gradient(155deg, transparent 49%, rgb(17 17 17 / 0.3) 50%, transparent 51%) top / 100% 60% no-repeat, linear-gradient(-155deg, transparent 49%, rgb(17 17 17 / 0.3) 50%, transparent 51%) top / 100% 60% no-repeat, var(--color-paper-core); border: 1px solid var(--color-ink); visibility: hidden; pointer-events: none; }
+.sp-toss__msg { position: absolute; bottom: 0.4em; left: 1.8em; font-size: 0.7em; opacity: 0.7; }

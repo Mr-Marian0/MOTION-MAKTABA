@@ -1,0 +1,9 @@
+/* Blur Accordion: each answer carries its own SVG blur filter (vertical only). */
+@import url('_panel.css');
+.sp-blur { display: grid; place-items: center; background: var(--color-paper-dark); }
+.sp-blur__defs { position: absolute; width: 0; height: 0; }
+.sp-blur__list { display: grid; gap: 0.6em; width: min(26em, 86%); }
+.sp-blur__item { overflow: hidden; background: var(--color-bone); border: 1.5px solid var(--color-ink); border-radius: 0.5em; }
+.sp-blur__q { width: 100%; padding: 0.8em 1em; font: 400 1.2em/1 var(--font-display); text-align: left; color: var(--color-bone); background: var(--sp-accent); border: 0; cursor: pointer; }
+.sp-blur__a { overflow: hidden; }
+.sp-blur__a p { margin: 0; padding: 0.8em 1em; font-size: 0.85em; line-height: 1.5; }

@@ -1,0 +1,6 @@
+/* Sort Footer: every column starts at the band's left edge and is placed by xPercent (one column = 100%). Shade comes from --v. */
+@import url('_panel.css');
+.sp-sort__foot { position: absolute; right: 0; bottom: 0; left: 0; z-index: 2; color: var(--color-bone); background: var(--color-ink); }
+.sp-sort__band { position: relative; height: 3.6em; overflow: hidden; cursor: pointer; }
+.sp-sort__band i { position: absolute; bottom: 0; left: 0; background: color-mix(in srgb, var(--sp-accent) calc(100% - var(--v)), var(--color-bone)); }
+.sp-sort__cols { display: flex; gap: 1.6em; padding: 1em 1.8em 1.3em; font-size: 0.9em; letter-spacing: 0.08em; text-transform: uppercase; }

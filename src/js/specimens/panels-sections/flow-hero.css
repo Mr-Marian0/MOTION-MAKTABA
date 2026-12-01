@@ -1,0 +1,6 @@
+/* Flow Hero: the canvas fills the hero; the copy sits on a cream card over it. */
+@import url('_panel.css');
+.sp-flow { background: var(--color-paper-core); }
+.sp-flow__cv { position: absolute; inset: 0; width: 100%; height: 100%; }
+.sp-flow__copy { inset: auto; top: 50%; left: 50%; padding: 1.4em 2em; background: color-mix(in srgb, var(--color-paper-core) 88%, transparent); border: 1.5px solid var(--color-ink); border-radius: 0.5em; translate: -50% -50%; pointer-events: none; }
+.sp-flow__title { font: 400 2.8em/1 var(--font-display); letter-spacing: -0.03em; }

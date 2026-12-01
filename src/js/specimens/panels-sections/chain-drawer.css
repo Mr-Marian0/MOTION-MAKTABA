@@ -1,0 +1,8 @@
+/* Chain Drawer: beads hang in a column from the top; each is pulled down by its share of the stretch. */
+@import url('_panel.css');
+.sp-chain__rig { position: absolute; top: 0; right: 2.4em; z-index: 3; display: grid; justify-items: center; }
+.sp-chain__bead { width: 0.55em; height: 0.55em; margin-bottom: 0.15em; background: radial-gradient(circle at 35% 35%, var(--color-paper-core), var(--color-kraft-deep)); border-radius: 50%; }
+.sp-chain__pull { width: 1.2em; height: 2em; margin-top: 0.1em; padding: 0; background: var(--color-kraft); border: 1.5px solid var(--color-ink); border-radius: 0.6em 0.6em 0.4em 0.4em; cursor: grab; touch-action: none; }
+.sp-chain__drawer { position: absolute; top: 0; right: 0; bottom: 0; z-index: 2; display: grid; align-content: center; gap: 0.4em; width: 15em; padding: 1.6em 1.4em 1.6em 1.6em; background: var(--sp-accent); border-left: 1.5px solid var(--color-ink); }
+.sp-chain__title { font: 400 1.7em/1 var(--font-display); }
+.sp-chain__text { font-size: 0.85em; }

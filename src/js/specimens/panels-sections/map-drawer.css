@@ -1,0 +1,26 @@
+/* Map Drawer: four quadrants share one map (each shows its quarter via background-position).
+   The right flap hinges on its left edge; the bottom flap hinges on its top edge, folded up behind the top row. */
+@import url('_panel.css');
+.sp-map__drawer { position: absolute; right: 1.4em; bottom: 1.4em; z-index: 2; display: grid; width: 18em; perspective: 50em; }
+.sp-map__top { display: grid; grid-template-columns: 1fr 1fr; transform-style: preserve-3d; }
+.sp-map__flap { position: relative; display: grid; transform-style: preserve-3d; }
+.sp-map__flap--r { transform-origin: 0 50%; }
+.sp-map__flap--b { grid-template-columns: 1fr 1fr; transform-origin: 50% 0; }
+.sp-map__face, .sp-map__back { height: 5.5em; backface-visibility: hidden; }
+.sp-map__face {
+  border: 1px solid var(--color-ink);
+  background:
+    linear-gradient(32deg, transparent 47%, var(--sp-accent) 47% 50%, transparent 50%),
+    linear-gradient(-58deg, transparent 60%, var(--color-kraft) 60% 62%, transparent 62%),
+    linear-gradient(90deg, transparent 48%, rgb(17 17 17 / 0.25) 48% 49%, transparent 49%),
+    radial-gradient(circle at 70% 30%, color-mix(in srgb, var(--sp-accent) 20%, transparent) 0 18%, transparent 19%),
+    var(--color-paper-core);
+  background-size: 200% 200%;
+}
+.sp-map__face--tl { background-position: 0 0; }
+.sp-map__face--tr { background-position: 100% 0; }
+.sp-map__face--bl { background-position: 0 100%; }
+.sp-map__face--br { background-position: 100% 100%; }
+.sp-map__back { position: absolute; inset: 0; background: repeating-linear-gradient(45deg, var(--color-kraft-core) 0 0.4em, var(--color-kraft) 0.4em 0.8em); border: 1px solid var(--color-ink); transform: rotateY(180deg); }
+.sp-map__flap--b .sp-map__back { height: auto; transform: rotateX(180deg); }
+.sp-map__pin { position: absolute; top: 40%; left: 62%; width: 1em; height: 1em; background: var(--color-ink); border: 0.25em solid var(--color-bone); border-radius: 50% 50% 50% 0; rotate: -45deg; }

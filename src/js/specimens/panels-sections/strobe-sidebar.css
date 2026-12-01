@@ -1,0 +1,7 @@
+/* Strobe Sidebar: ghosts are outline-only copies of the sidebar's box, frozen at flash moments. */
+@import url('_panel.css');
+.sp-strobe__side, .sp-strobe__ghost { position: absolute; top: 0; bottom: 0; left: 0; width: 12em; }
+.sp-strobe__side { z-index: 3; padding: 1.6em 1.2em; color: var(--color-bone); background: var(--sp-accent); border-right: 1.5px solid var(--color-ink); }
+.sp-strobe__side nav { display: grid; gap: 0.4em; }
+.sp-strobe__side a { padding: 0.5em 0.6em; font: 400 1.2em/1 var(--font-display); }
+.sp-strobe__ghost { z-index: 2; border: 2px solid var(--sp-accent); border-left: 0; background: color-mix(in srgb, var(--sp-accent) 10%, transparent); visibility: hidden; pointer-events: none; }

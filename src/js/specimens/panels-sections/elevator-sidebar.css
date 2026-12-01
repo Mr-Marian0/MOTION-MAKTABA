@@ -1,0 +1,13 @@
+/* Elevator Sidebar: the car sits behind the floor buttons; its doors close from each side (scaleX from the outer edge). */
+@import url('_panel.css');
+.sp-elev__shaft { position: absolute; top: 0; bottom: 0; left: 0; z-index: 2; display: grid; grid-template-rows: auto 1fr; gap: 0.8em; width: 12em; padding: 1em; background: var(--color-ink); color: var(--color-bone); }
+.sp-elev__display { justify-self: center; min-width: 2.2em; padding: 0.2em 0.6em; font: 700 1.3em/1 var(--font-mono); text-align: center; color: var(--sp-accent); background: #000; border: 1px solid var(--color-kraft-deep); border-radius: 0.2em; }
+.sp-elev__floors { position: relative; display: grid; align-content: space-evenly; border-inline: 2px dashed rgb(250 250 247 / 0.2); }
+.sp-elev__floor { position: relative; z-index: 1; display: flex; gap: 0.8em; align-items: center; padding: 0.75em 0.9em; text-align: left; letter-spacing: 0.06em; color: inherit; background: none; border: 0; cursor: pointer; }
+.sp-elev__floor span { width: 1.2em; opacity: 0.6; }
+.sp-elev__floor[aria-current] { color: var(--color-ink); font-weight: 700; }
+.sp-elev__car { position: absolute; top: 0; right: 0; left: 0; overflow: hidden; background: var(--sp-accent); border-radius: 0.2em; }
+.sp-elev__door { position: absolute; top: 0; bottom: 0; width: 50%; background: var(--color-kraft-deep); transform: scaleX(0); }
+.sp-elev__door--l { left: 0; transform-origin: 0 50%; border-right: 1px solid var(--color-ink); }
+.sp-elev__door--r { right: 0; transform-origin: 100% 50%; }
+.sp-elev__page { left: 12em; }

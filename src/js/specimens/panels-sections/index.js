@@ -62,4 +62,55 @@ export default [
   'float-accordion',
   'buoy-footer',
   'levitate-hero',
+  // Round two: two per motion-effect family, in taxonomy order (shared wiring: _pn.js)
+  'bulge-hero', // Deformation
+  'bend-sidebar', // Deformation
+  'grid-expand', // Scaling
+  'scale-accordion', // Scaling
+  'fan-footer', // Folding
+  'map-drawer', // Folding
+  'shatter-hero', // Fragmentation
+  'merge-sidebar', // Fragmentation
+  'condense-panel', // Phase-change
+  'crystal-drawer', // Phase-change
+  'tiles-hero', // Sliding
+  'conveyor-footer', // Sliding
+  'balloon-panel', // Rising
+  'elevator-sidebar', // Rising
+  'domino-accordion', // Falling
+  'anchor-drawer', // Falling
+  'crawl-sidebar', // Locomotion
+  'jump-footer', // Locomotion
+  'cloud-hero', // Floating
+  'kite-panel', // Floating
+  'bezier-drawer', // Path-following
+  'toss-footer', // Path-following
+  'barrel-hero', // Rotating
+  'corkscrew-accordion', // Rotating
+  'orbit-sidebar', // Orbiting
+  'helix-footer', // Orbiting
+  'gear-drawer', // Mechanical-motion
+  'cam-accordion', // Mechanical-motion
+  'breathe-panel', // Oscillating
+  'pendulum-footer', // Oscillating
+  'snap-drawer', // Bouncing
+  'impact-hero', // Bouncing
+  'flag-hero', // Physics-based-motion
+  'chain-drawer', // Physics-based-motion
+  'tassel-sidebar', // Secondary-motion
+  'jelly-panel', // Secondary-motion
+  'confetti-footer', // Particle-motion
+  'flock-hero', // Particle-motion
+  'flow-hero', // Procedural-motion
+  'vine-footer', // Procedural-motion
+  'strobe-sidebar', // Motion-trail
+  'blur-accordion', // Motion-trail
+  'wave-footer', // Wave-propagation
+  'stadium-accordion', // Wave-propagation
+  'smoke-drawer', // Fluid-flow
+  'fire-footer', // Fluid-flow
+  'caustic-hero', // Light-effect
+  'prism-sidebar', // Light-effect
+  'datamosh-hero', // Glitching
+  'sort-footer', // Glitching
 ];

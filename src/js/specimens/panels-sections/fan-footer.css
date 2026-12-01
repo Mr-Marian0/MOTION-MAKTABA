@@ -1,0 +1,12 @@
+/* Fan Footer: panels hinge on their left edge; each sits in the row after the previous one. */
+@import url('_panel.css');
+.sp-fan__foot { position: absolute; right: 0; bottom: 0; left: 0; z-index: 2; color: var(--color-bone); background: var(--sp-accent); }
+.sp-fan__bar { display: flex; align-items: center; justify-content: space-between; padding: 0.9em 1.6em; }
+.sp-fan__bar b { font: italic 400 1.4em/1 var(--font-display); }
+.sp-fan__screen { display: grid; grid-template-columns: repeat(4, 1fr); overflow: hidden; padding: 0 1.2em; perspective: 40em; }
+.sp-fan__panel { position: relative; display: grid; align-content: start; gap: 0.35em; margin: 0 0 1.2em; padding: 0.8em 0.9em; font-size: 0.85em; background: color-mix(in srgb, var(--sp-accent) 85%, var(--color-bone)); border-left: 1px solid rgb(250 250 247 / 0.25); transform-origin: 0 50%; }
+.sp-fan__panel:nth-child(even) { background: color-mix(in srgb, var(--sp-accent) 92%, var(--color-ink)); }
+.sp-fan__panel b { margin-bottom: 0.3em; letter-spacing: 0.14em; text-transform: uppercase; }
+.sp-fan__panel a { opacity: 0.85; }
+.sp-fan__panel a:hover { opacity: 1; text-decoration: underline; }
+.sp-fan__shade { position: absolute; inset: 0; background: linear-gradient(90deg, transparent, rgb(0 0 0 / 0.6)); opacity: 0; pointer-events: none; }

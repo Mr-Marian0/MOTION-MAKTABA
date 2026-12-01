@@ -1,0 +1,8 @@
+/* Corkscrew Accordion: the answer card spins in 3D, so its section gives it perspective. */
+@import url('_panel.css');
+.sp-cork { display: grid; place-items: center; background: var(--color-paper-dark); }
+.sp-cork__list { display: grid; gap: 0.6em; width: min(26em, 86%); }
+.sp-cork__item { background: var(--color-bone); border: 1.5px solid var(--color-ink); border-radius: 0.5em; perspective: 30em; }
+.sp-cork__q { width: 100%; padding: 0.8em 1em; font: 400 1.2em/1 var(--font-display); text-align: left; background: none; border: 0; cursor: pointer; }
+.sp-cork__a { overflow: visible; }
+.sp-cork__p { margin: 0 0.8em 0.8em; padding: 0.7em 0.9em; font-size: 0.85em; line-height: 1.45; color: var(--color-bone); background: var(--sp-accent); border-radius: 0.35em; }

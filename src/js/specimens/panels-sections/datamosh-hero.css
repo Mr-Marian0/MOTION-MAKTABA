@@ -1,0 +1,13 @@
+/* Datamosh Hero: the base and every block hold both slides; data-at picks which one shows. */
+@import url('_panel.css');
+.sp-mosh__base, .sp-mosh__blocks { position: absolute; inset: 0; }
+.sp-mosh__slide { position: absolute; inset: 0; display: none; place-content: center; justify-items: center; gap: 0.6em; }
+[data-at="0"] > .sp-mosh__slide--a, [data-at="0"] > .sp-mosh__in > .sp-mosh__slide--a,
+[data-at="1"] > .sp-mosh__slide--b, [data-at="1"] > .sp-mosh__in > .sp-mosh__slide--b { display: grid; }
+.sp-mosh[data-at="0"] .sp-mosh__base > .sp-mosh__slide--a, .sp-mosh[data-at="1"] .sp-mosh__base > .sp-mosh__slide--b { display: grid; }
+.sp-mosh__slide--a { color: var(--color-ink); background: radial-gradient(circle at 30% 30%, var(--color-kraft-core), var(--color-paper-core) 60%); }
+.sp-mosh__slide--b { color: var(--color-bone); background: radial-gradient(circle at 70% 60%, var(--sp-accent), var(--color-ink) 75%); }
+.sp-mosh__title { font: italic 400 5em/1 var(--font-display); letter-spacing: -0.04em; }
+.sp-mosh__block { position: absolute; overflow: hidden; visibility: hidden; transform-origin: 0 50%; }
+.sp-mosh__in { position: absolute; }
+.sp-mosh__btn { z-index: 2; }

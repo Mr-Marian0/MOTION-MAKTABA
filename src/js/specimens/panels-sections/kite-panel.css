@@ -1,0 +1,13 @@
+/* Kite Panel: the card sits low-left; the kite and string are placed in stage pixels by JS. */
+@import url('_panel.css');
+.sp-kite { background: linear-gradient(var(--color-paper-core), var(--color-paper-dark)); }
+.sp-kite__card { position: absolute; bottom: 1.4em; left: 1.6em; z-index: 2; display: grid; gap: 0.5em; width: 16em; padding: 1.1em 1.3em; border-radius: 0.6em; box-shadow: 0.3em 0.3em 0 var(--color-ink); }
+.sp-kite__h { font: 400 1.6em/1 var(--font-display); }
+.sp-kite__more { overflow: hidden; }
+.sp-kite__more p { margin: 0.4em 0 0; font-size: 0.8em; line-height: 1.45; }
+.sp-kite__btn { justify-self: start; }
+.sp-kite__string { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.sp-kite__string path { fill: none; stroke: var(--color-ink); stroke-width: 1; }
+.sp-kite__kite { position: absolute; top: -1.6em; left: -1.1em; z-index: 3; width: 2.2em; height: 3.2em; visibility: hidden; transform-origin: 50% 100%; }
+.sp-kite__kite::before { content: ""; position: absolute; inset: 0; background: conic-gradient(from 0deg at 50% 38%, var(--sp-accent) 0 25%, var(--color-kraft-core) 0 50%, var(--sp-accent) 0 75%, var(--color-kraft-core) 0); clip-path: polygon(50% 0, 100% 38%, 50% 100%, 0 38%); }
+.sp-kite__tail { position: absolute; top: 96%; left: 50%; width: 2px; height: 2.4em; background: repeating-linear-gradient(var(--color-ink) 0 0.3em, transparent 0.3em 0.5em); transform-origin: 50% 0; }

@@ -1,0 +1,10 @@
+/* Confetti Footer: the burst point is moved onto the button's center; scraps fly from there. */
+@import url('_panel.css');
+.sp-conf__foot { position: absolute; right: 0; bottom: 0; left: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 1em; padding: 1.6em 2em; color: var(--color-bone); background: var(--color-ink); }
+.sp-conf__h { display: block; font: 400 1.8em/1 var(--font-display); }
+.sp-conf__sub { font-size: 0.8em; opacity: 0.75; }
+.sp-conf__btn { padding: 0.8em 1.6em; color: var(--color-ink); background: var(--sp-accent); border-color: var(--sp-accent); }
+.sp-conf__burst { position: absolute; top: 0; left: 0; width: 0; height: 0; z-index: 3; pointer-events: none; perspective: 20em; }
+.sp-conf__burst i { position: absolute; width: 0.45em; height: 0.7em; margin: -0.35em 0 0 -0.22em; border-radius: 0.05em; opacity: 0; visibility: hidden; }
+.sp-conf__burst i:nth-child(3n) { width: 0.6em; height: 0.3em; }
+.sp-conf__msg { position: absolute; bottom: 0.4em; left: 2em; font-size: 0.7em; opacity: 0.7; }

@@ -1,0 +1,6 @@
+/* Barrel Hero: words show only their front face, so the back half of each roll is a blink of empty space. */
+@import url('_panel.css');
+.sp-barrel { background: var(--color-paper-core); }
+.sp-barrel__line { max-width: 90%; padding: 0; font: 400 3.2em/1.1 var(--font-display); letter-spacing: -0.03em; color: var(--color-ink); background: none; border: 0; cursor: pointer; perspective: 10em; }
+.sp-barrel__w { display: inline-block; backface-visibility: hidden; }
+.sp-barrel__w:last-child { font-style: italic; color: var(--sp-accent); }

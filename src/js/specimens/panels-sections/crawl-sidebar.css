@@ -1,0 +1,9 @@
+/* Crawl Sidebar: the caterpillar rides the sidebar's right edge near the bottom; its last segment is the head. */
+@import url('_panel.css');
+.sp-crawl .sp-pn__page { left: 3.4em; }
+.sp-crawl__side { position: absolute; top: 0; bottom: 0; left: 0; z-index: 2; width: 0; overflow: hidden; color: var(--color-bone); background: color-mix(in srgb, var(--sp-accent) 85%, var(--color-ink)); }
+.sp-crawl__nav { display: grid; gap: 0.3em; width: 13em; padding: 1.6em 1.2em; }
+.sp-crawl__nav a { padding: 0.5em 0.6em; letter-spacing: 0.06em; }
+.sp-crawl__bug { position: absolute; bottom: 2.2em; left: -0.4em; z-index: 3; display: flex; align-items: flex-end; transform-origin: 0 50%; pointer-events: none; }
+.sp-crawl__bug i { width: 0.9em; height: 0.9em; margin-right: -0.3em; background: var(--sp-accent); border: 1.5px solid var(--color-ink); border-radius: 50%; }
+.sp-crawl__bug i:last-child { width: 1.1em; height: 1.1em; background: radial-gradient(circle at 70% 35%, var(--color-ink) 0 0.1em, transparent 0.12em), var(--color-kraft); }

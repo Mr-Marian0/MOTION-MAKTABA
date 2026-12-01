@@ -1,0 +1,8 @@
+/* Stadium Accordion: headers jump from their bottom edge. */
+@import url('_panel.css');
+.sp-stad { display: grid; place-items: center; background: var(--color-paper-dark); }
+.sp-stad__list { display: grid; gap: 0.45em; width: min(24em, 84%); }
+.sp-stad__q { width: 100%; padding: 0.65em 1em; font: 400 1.15em/1 var(--font-display); text-align: left; background: var(--color-bone); border: 1.5px solid var(--color-ink); border-radius: 0.4em; transform-origin: 50% 100%; cursor: pointer; }
+.sp-stad__q[aria-expanded="true"] { color: var(--color-bone); background: var(--sp-accent); }
+.sp-stad__a { overflow: hidden; }
+.sp-stad__a p { margin: 0; padding: 0.5em 1em 0.3em; font-size: 0.85em; }
