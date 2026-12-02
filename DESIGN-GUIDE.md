@@ -28,6 +28,27 @@ Every request is a starting point, not the whole brief, with or without an image
 - Expose useful extras as workbench settings (direction, color, speed, amount) so they can be tuned or turned off.
 - List the extras you added in the reply, so the owner can veto them.
 
+## 2c. Be original (standing instruction from the owner)
+
+Every design must be unique: different from the other designs in the drawer, and different from generic output. **Never ship the first, obvious idea.**
+
+Before writing code:
+1. Write down the obvious version (the one any generator would produce first) and set it aside.
+2. Look at the closest designs already in the drawer (`index.js`) and at earlier iterations of the same request.
+3. Build something that differs from both in **structure**, not just in looks.
+
+**Design anti-pattern register.** Reject:
+- Generic dashboard templates.
+- Repeated sidebar and card combinations.
+- Predictable hero sections.
+- Excessive rounded containers.
+- Default Tailwind-looking aesthetics.
+- Recycled layouts from previous iterations.
+
+A design is **not** unique just because its colors, fonts and spacing changed. It needs structural differences in at least one of: **composition, navigation, hierarchy, interaction**.
+
+This doesn't conflict with §3: a variant may reuse a design's structure (that's what a variant is), but a **new card** must bring a new structure. Reusing CSS and markup classes to save bytes is fine; reusing the layout idea is not. In the reply, name the obvious idea you rejected in one line.
+
 ## 3. Digest (do this before writing code)
 
 Split the request into two parts and show it to the owner in one short table:

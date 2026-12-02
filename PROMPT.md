@@ -186,3 +186,4 @@ The catalog renders from this data. **Adding a card** means adding one object.
 - Comment each timeline with what it does and why.
 - Update the README's "How to add a section / effect / card" when you add a new pattern.
 - No lorem ipsum in visible UI. Use real copy or a marked `TODO`.
+- Be original: skip the first obvious idea, and make each design structurally different (composition, navigation, hierarchy, interaction) from the others and from generic output. A change of colors, fonts or spacing alone doesn't count. See the anti-pattern register in [DESIGN-GUIDE.md §2c](DESIGN-GUIDE.md).
