@@ -30,6 +30,7 @@
 @import url("./sections/portal-hero.css") layer(components);
 @import url("./sections/collection.css") layer(components);
 @import url("./sections/census.css") layer(components);
+@import url("./sections/colophon.css") layer(components);
 
 /* Pages */
 @import url("./pages/library.css") layer(components);

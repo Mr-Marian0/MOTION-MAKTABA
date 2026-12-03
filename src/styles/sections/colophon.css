@@ -1,0 +1,78 @@
+/* ==========================================================================
+   COLOPHON — credits strip at the foot of every page.
+   An umber sheet torn along its top, set like a library catalogue card:
+   a stamped monogram, three filed entries, and the signature line.
+   Content: src/js/sections/colophon.js (from src/data/site.js).
+   ========================================================================== */
+
+.colophon {
+  --tear-depth: 16px;
+  --tear-period: 260px;
+  position: relative;
+  z-index: 1;
+  margin-top: calc(-1 * var(--tear-depth));
+  padding: calc(clamp(2.5rem, 5vw, 4rem) + var(--tear-depth)) clamp(1rem, 4vw, 4rem) clamp(2rem, 4vw, 3rem);
+  color: var(--color-paper);
+  background: var(--tex-noise), var(--color-umber);
+}
+
+.colophon__inner {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1.5rem clamp(1.5rem, 4vw, 3.5rem);
+  align-items: center;
+  max-width: 90rem;
+  margin: 0 auto;
+}
+
+/* Ink-stamp monogram, slightly off-square like a hand-pressed mark. */
+.colophon__mark {
+  display: grid;
+  place-items: center;
+  width: 4.5rem;
+  aspect-ratio: 1;
+  font-family: var(--font-display);
+  font-size: 2.6rem;
+  font-style: italic;
+  font-variation-settings: "opsz" 144, "SOFT" 60;
+  line-height: 1;
+  color: var(--color-kraft-core);
+  border: 2px solid currentColor;
+  border-radius: 3px;
+  transform: rotate(-4deg);
+  opacity: 0.9;
+}
+
+.colophon__card {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem clamp(1.5rem, 5vw, 4.5rem);
+}
+.colophon__card > div {
+  display: grid;
+  gap: 0.35rem;
+  padding-left: 0.9rem;
+  border-left: 1px solid rgb(243 235 221 / 0.25);
+}
+.colophon__card dt { color: var(--color-kraft-core); }
+.colophon__card dd {
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 2vw, 1.6rem);
+}
+
+/* Version reads like a filing label. */
+.colophon__ver {
+  font-family: var(--font-mono);
+  font-size: 0.8em;
+  padding: 0.1em 0.45em;
+  color: var(--color-umber);
+  background: var(--color-tape);
+  border-radius: 2px;
+}
+
+.colophon__sign {
+  grid-column: 1 / -1;
+  padding-top: 1rem;
+  border-top: 1px solid rgb(243 235 221 / 0.18);
+  color: rgb(243 235 221 / 0.6);
+}

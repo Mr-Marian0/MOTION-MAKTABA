@@ -24,6 +24,7 @@ Stack: HTML · plain CSS (tokens + layers, no build step) · GSAP + ScrollTrigge
 | 2 | The Collections | `index.html` (`#collection`) | `src/styles/sections/collection.css` | `src/js/sections/collection.js` + `src/data/cards.js` |
 | — | Library pages | `library/*.html` | `src/styles/pages/library.css` | `src/js/sections/library-header.js` |
 | — | Design lab (every drawer) | `library/*.html` | `src/styles/pages/lab.css` | `src/js/sections/specimen-lab.js` + `lab-code.js`, designs in `src/js/specimens/<drawer>/` |
+| — | Colophon (credits + version, every page) | `<footer data-section="colophon">` | `src/styles/sections/colophon.css` | `src/js/sections/colophon.js` + `src/data/site.js` (version lives here) |
 | — | Page transition | (injected) | `src/styles/components/page-transition.css` | `src/js/core/page-transition.js` |
 
 **Section 2** lists 8 component drawers in alternating left/right rows: Navigation, Buttons & Controls, Cards & Containers, Panels & Sections, Overlays & Popups, Forms & Inputs, Typography & Media, Data & Feedback. Each row has a kraft plate with a looping paper mock-up (the `ui-specimen` effect), and each drawer opens its own page in `library/`. Every drawer page is a design lab. Navigation Bar has 14 designs, Buttons & Controls 7, Cards & Containers 6, Panels & Sections 6, Forms & Inputs 6, Overlays & Popups 7, Typography & Media 8 and Data & Feedback 7 (61 in all). A drawer with no designs shows a "drawer empty" guide.
