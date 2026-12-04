@@ -25,6 +25,7 @@
 
 /* Shared components */
 @import url("./components/page-transition.css") layer(components);
+@import url("./components/brand.css") layer(components);
 
 /* Sections */
 @import url("./sections/portal-hero.css") layer(components);

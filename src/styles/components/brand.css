@@ -1,0 +1,41 @@
+/* ==========================================================================
+   BRAND — the site logo (src/assets/brand/logo.png), set like a printed
+   label pasted onto the paper: a slight tilt and a thin shadow, which
+   straighten and lift when it is a link under the pointer.
+   Used in the hero corner, the drawer headers and the colophon.
+   ========================================================================== */
+
+.brand-logo {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 1px 0 rgb(62 44 31 / 0.3)) drop-shadow(0 6px 10px rgb(17 17 17 / 0.16));
+  transform: rotate(-1.5deg);
+  transition: transform var(--dur-base) var(--ease-settle), filter var(--dur-base) var(--ease-settle);
+}
+a:is(:hover, :focus-visible) > .brand-logo {
+  transform: rotate(0deg) translateY(-2px);
+  filter: drop-shadow(0 1px 0 rgb(62 44 31 / 0.3)) drop-shadow(0 10px 14px rgb(17 17 17 / 0.22));
+}
+a:focus-visible > .brand-logo {
+  outline: 2px solid var(--color-ink);
+  outline-offset: 4px;
+}
+
+/* Hero, top-left corner (replaces the text mark there). */
+.hero-brand {
+  display: block;
+  width: clamp(6.5rem, 11vw, 10rem);
+  line-height: 0;
+}
+
+/* Drawer pages: top-right of the header, links home. */
+.library-header__brand {
+  display: block;
+  width: clamp(6rem, 10vw, 8.5rem);
+  line-height: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .brand-logo { transition: none; }
+}
